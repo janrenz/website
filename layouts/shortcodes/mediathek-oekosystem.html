@@ -1,0 +1,95 @@
+{{/*
+  Schema: Sammlungen als Bausteine eines Ökosystems.
+  Usage: {{< mediathek-oekosystem caption="…" >}}
+*/}}
+<figure class="jr-eco not-prose" role="group" aria-label="Schema: Wer sucht, über welche Zugänge, auf welchen Sammlungen">
+<div class="jr-eco-scroll">
+<svg viewBox="0 0 760 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="eco-title eco-desc">
+  <title id="eco-title">Mediensammlungen als Bausteine eines Ökosystems</title>
+  <desc id="eco-desc">Oben stehen die Suchenden: Lehrkräfte, KI-Assistenten, Lernplattformen und generative KI-Werkzeuge. Ihre Anfragen laufen zunehmend über Agenten und MCP. In der Mitte stehen drei Zugänge: die Mediathek-Oberfläche als Nische, eine offene Kontextsuche, die selbst wieder per MCP nutzbar ist, und MCP-Schnittstellen der einzelnen Sammlungen. Darunter liegt die Erschließung mit Metadaten, Lehrplanbezug, Lizenzen, Qualitätsprüfung und Barrierefreiheit. Ganz unten liegen die Sammlungen selbst.</desc>
+  <defs>
+    <marker id="eco-ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="ah" d="M0 0 L10 5 L0 10 z"/></marker>
+    <marker id="eco-aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="aa" d="M0 0 L10 5 L0 10 z"/></marker>
+  </defs>
+
+  <text class="h" x="20" y="18">WER SUCHT</text>
+  <rect class="b" x="20" y="26" width="165" height="50" rx="8"/>
+  <text class="t" x="102" y="47" text-anchor="middle">Lehrkraft</text>
+  <text class="m" x="102" y="64" text-anchor="middle">sucht selbst, seltener</text>
+  <rect class="b" x="205" y="26" width="165" height="50" rx="8"/>
+  <text class="t" x="287" y="47" text-anchor="middle">KI-Assistent</text>
+  <text class="m" x="287" y="64" text-anchor="middle">sucht im Auftrag</text>
+  <rect class="b" x="390" y="26" width="165" height="50" rx="8"/>
+  <text class="t" x="472" y="47" text-anchor="middle">Lernplattform</text>
+  <text class="m" x="472" y="64" text-anchor="middle">bettet Medien ein</text>
+  <rect class="b" x="575" y="26" width="165" height="50" rx="8"/>
+  <text class="t" x="657" y="47" text-anchor="middle">Generative KI</text>
+  <text class="m" x="657" y="64" text-anchor="middle">braucht Quellen</text>
+
+  <line class="l" x1="102" y1="76" x2="102" y2="100"/>
+  <line class="l" x1="287" y1="76" x2="287" y2="100"/>
+  <line class="l" x1="472" y1="76" x2="472" y2="100"/>
+  <line class="l" x1="657" y1="76" x2="657" y2="100"/>
+  <line class="l" x1="102" y1="100" x2="657" y2="100"/>
+  <text class="m" x="241" y="118" text-anchor="middle">zunehmend von Agenten, per MCP</text>
+  <line class="l" x1="102" y1="100" x2="102" y2="146" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="380" y1="100" x2="380" y2="146" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="657" y1="100" x2="657" y2="146" marker-end="url(#eco-ah)"/>
+
+  <text class="h" x="20" y="142">ZUGÄNGE</text>
+  <rect class="n" x="20" y="150" width="165" height="86" rx="8"/>
+  <text class="t" x="102" y="176" text-anchor="middle">Mediathek-Oberfläche</text>
+  <text class="m" x="102" y="196" text-anchor="middle">Recherche, Kuration,</text>
+  <text class="m" x="102" y="211" text-anchor="middle">Medienberatung</text>
+  <text class="m" x="102" y="226" text-anchor="middle">→ Nische</text>
+
+  <rect class="k" x="205" y="150" width="350" height="86" rx="8"/>
+  <text class="ka" x="380" y="174" text-anchor="middle">Offene Kontextsuche</text>
+  <text class="m" x="380" y="194" text-anchor="middle">kennt Vorhaben, Klasse und Bedarfe · erklärt Treffer</text>
+  <text class="m" x="380" y="209" text-anchor="middle">erkennt Lücken · übergibt an generative KI</text>
+  <text class="m" x="380" y="224" text-anchor="middle">Kontext bleibt bei Schule und Lehrkraft</text>
+  <path class="la" d="M530 150 C530 128 548 118 548 104" marker-end="url(#eco-aa)"/>
+  <text class="m" x="522" y="128" text-anchor="end">selbst wieder Baustein</text>
+  <line class="l" x1="555" y1="193" x2="573" y2="193" marker-end="url(#eco-ah)"/>
+
+  <rect class="b" x="575" y="150" width="165" height="86" rx="8"/>
+  <text class="t" x="657" y="176" text-anchor="middle">MCP-Schnittstellen</text>
+  <text class="m" x="657" y="196" text-anchor="middle">der einzelnen</text>
+  <text class="m" x="657" y="211" text-anchor="middle">Sammlungen,</text>
+  <text class="m" x="657" y="226" text-anchor="middle">direkt für Agenten</text>
+
+  <line class="l" x1="102" y1="236" x2="102" y2="266" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="380" y1="236" x2="380" y2="266" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="657" y1="236" x2="657" y2="266" marker-end="url(#eco-ah)"/>
+
+  <rect class="s" x="20" y="270" width="720" height="58" rx="8"/>
+  <text class="t" x="380" y="293" text-anchor="middle">Erschließung: das eigentliche Kapital</text>
+  <text class="m" x="380" y="313" text-anchor="middle">Metadaten · Lehrplanbezug · Lizenzen und Rechte · Qualitätsprüfung · Barrierefreiheit · stabile IDs</text>
+
+  <line class="l" x1="120" y1="366" x2="120" y2="332" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="234" y1="366" x2="234" y2="332" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="380" y1="366" x2="380" y2="332" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="526" y1="366" x2="526" y2="332" marker-end="url(#eco-ah)"/>
+  <line class="l" x1="672" y1="366" x2="672" y2="332" marker-end="url(#eco-ah)"/>
+
+  <text class="h" x="20" y="362">SAMMLUNGEN</text>
+  <rect class="b" x="20" y="370" width="136" height="52" rx="8"/>
+  <text class="t" x="88" y="392" text-anchor="middle">Landesmediatheken</text>
+  <text class="m" x="88" y="410" text-anchor="middle">kuratiert, lizenziert</text>
+  <rect class="b" x="166" y="370" width="136" height="52" rx="8"/>
+  <text class="t" x="234" y="392" text-anchor="middle">Schulfernsehen</text>
+  <text class="m" x="234" y="410" text-anchor="middle">Video und Audio</text>
+  <rect class="b" x="312" y="370" width="136" height="52" rx="8"/>
+  <text class="t" x="380" y="392" text-anchor="middle">OER-Sammlungen</text>
+  <text class="m" x="380" y="410" text-anchor="middle">offen, bearbeitbar</text>
+  <rect class="b" x="458" y="370" width="136" height="52" rx="8"/>
+  <text class="t" x="526" y="392" text-anchor="middle">Verlage, Anbieter</text>
+  <text class="m" x="526" y="410" text-anchor="middle">lizenzpflichtig</text>
+  <rect class="b" x="604" y="370" width="136" height="52" rx="8"/>
+  <text class="t" x="672" y="392" text-anchor="middle">Archive, Museen</text>
+  <text class="m" x="672" y="410" text-anchor="middle">Kulturgut</text>
+</svg>
+</div>
+<span class="jr-eco-hint">← Grafik seitlich wischen →</span>
+{{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}
+</figure>

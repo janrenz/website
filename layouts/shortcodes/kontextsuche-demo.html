@@ -1,0 +1,53 @@
+{{/*
+  Interaktiver Prototyp „Kontextsuche für Bildungsmedien“.
+  Usage: {{< kontextsuche-demo >}}
+*/}}
+<div class="ks-demo not-prose" data-ks-demo>
+  <div class="ks-head">
+    <span class="ks-badge">Prototyp</span>
+    <strong>Kontextsuche für Bildungsmedien</strong>
+    <span class="ks-note">Läuft nur in deinem Browser · illustrative Beispieldaten</span>
+  </div>
+  <div class="ks-grid">
+    <aside class="ks-context" aria-label="Mein Kontext">
+      <h4>Mein Kontext</h4>
+      <p class="ks-vorhaben"><span>Vorhaben</span>Doppelstunde Biologie, Einstieg über ein Experiment</p>
+      <label class="ks-field">Klasse
+        <select data-ks="grade">
+          <option value="6">6</option>
+          <option value="8" selected>8</option>
+          <option value="11">11</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Bedarfe meiner Lerngruppe</legend>
+        <label><input type="checkbox" data-ks="subtitles" checked> Videos mit Untertiteln</label>
+        <label><input type="checkbox" data-ks="easy"> Texte in einfacher Sprache</label>
+        <label><input type="checkbox" data-ks="oer"> nur offen lizenziert (OER)</label>
+      </fieldset>
+      <fieldset>
+        <legend>Meine Sammlung</legend>
+        <label><input type="checkbox" data-ks="used" checked> „Aufbau eines Laubblatts“ schon genutzt</label>
+      </fieldset>
+      <p class="ks-privacy">Dieser Kontext liegt bei dir bzw. in der Instanz deiner Schule. An die Suche gehen nur Fach, Klasse und Bedarfe. Keine Namen, keine Schülerdaten.</p>
+    </aside>
+    <section class="ks-main">
+      <form class="ks-search" role="search">
+        <input type="search" data-ks="query" value="Fotosynthese" aria-label="Suchbegriff">
+        <div class="ks-presets">
+          <button type="button" data-ks-preset="Fotosynthese">Fotosynthese</button>
+          <button type="button" data-ks-preset="Pflanzen Licht Experiment">Pflanzen Licht Experiment</button>
+          <button type="button" data-ks-preset="Photosynthese Video">Photosynthese Video</button>
+        </div>
+      </form>
+      <div class="ks-tabs" role="tablist" aria-label="Zugang">
+        <button type="button" role="tab" data-ks-tab="mediathek" aria-selected="true">① Mediathek heute</button>
+        <button type="button" role="tab" data-ks-tab="kontext" aria-selected="false">② Kontextsuche</button>
+        <button type="button" role="tab" data-ks-tab="mcp" aria-selected="false">③ Als Baustein (MCP)</button>
+      </div>
+      <div class="ks-panel" data-ks="out" aria-live="polite"></div>
+    </section>
+  </div>
+</div>
+{{- $js := resources.Get "js/kontextsuche-demo.js" | resources.Minify | resources.Fingerprint "sha512" -}}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
