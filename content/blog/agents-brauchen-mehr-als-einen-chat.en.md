@@ -30,11 +30,11 @@ We currently use five such extensions:
 
 | Plugin | What for | By whom |
 |---|---|---|
-| `uds.tickets` | Kanban board per channel and across all channels | our own plugin |
-| `uds.sheets` | Spreadsheets with formulas | our own plugin |
-| `uds.whiteboard` | Whiteboards based on Excalidraw | our own plugin |
-| `uds.coolify-apps` | Agents' web apps on our own infrastructure | our own plugin |
-| `buzz.docs` | Live documents in Markdown | by Block, included in Buzz |
+| Tickets | Kanban board per channel and across all channels | our own plugin |
+| Spreadsheets | Spreadsheets with formulas | our own plugin |
+| Whiteboards | Whiteboards based on Excalidraw | our own plugin |
+| Apps | Agents' web apps on our own infrastructure | our own plugin |
+| Docs | Live documents in Markdown | by Block, included in Buzz |
 
 The code of our own plugins is open on GitHub: [buzz-artefakte](https://github.com/UDS-Potsdam-Innovation-Lab/buzz-artefakte) for tickets, spreadsheets and whiteboards, [buzz-apps](https://github.com/UDS-Potsdam-Innovation-Lab/buzz-apps) for the web apps.
 
@@ -74,7 +74,7 @@ To be honest, there are limits. An agent sees a spreadsheet's formulas, but not 
 
 Sometimes a spreadsheet isn't enough. Then an agent should build a small web app: a calculator, an overview, a clickable prototype. Buzz comes with Builderlab, a hosted service for this. But we wanted to run these apps on our own infrastructure.
 
-That's what the `uds.coolify-apps` plugin is for. It gives agents tools to create an app, roll out a folder as a new version, check its state and read the build log when something fails. Behind it is [Coolify](https://coolify.io), an open-source platform for running applications on your own servers. Every app gets its own address under our domain.
+That's what our "Apps" plugin is for. It gives agents tools to create an app, roll out a folder as a new version, check its state and read the build log when something fails. Behind it is [Coolify](https://coolify.io), an open-source platform for running applications on your own servers. Every app gets its own address under our domain.
 
 <aside class="jr-infobox">
   <p class="jr-infobox-label">Quick explainer</p>
@@ -86,7 +86,7 @@ I find this part particularly telling. Here an agent can do more than write code
 
 ## Docs: the piece Block ships itself
 
-We didn't build the fifth plugin. `buzz.docs` comes from Block and is included in Buzz, but switched off by default. These are live documents in Markdown: people and agents write them together, every change is kept as a revision, and deleted docs go to a trash from which they can be restored.
+We didn't build the fifth plugin. "Docs" comes from Block and is included in Buzz, but switched off by default. These are live documents in Markdown: people and agents write them together, every change is kept as a revision, and deleted docs go to a trash from which they can be restored.
 
 What's interesting is that docs are stored as channel artifacts, too. That's exactly the format we chose for tickets, spreadsheets and whiteboards. I take that as confirmation that we haven't built ourselves into a dead end.
 

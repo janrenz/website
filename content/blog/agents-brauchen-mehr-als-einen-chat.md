@@ -30,11 +30,11 @@ Fünf solcher Erweiterungen nutzen wir gerade:
 
 | Plugin | Wofür | Von wem |
 |---|---|---|
-| `uds.tickets` | Kanban-Board pro Kanal und über alle Kanäle | eigenes Plugin |
-| `uds.sheets` | Tabellen mit Formeln | eigenes Plugin |
-| `uds.whiteboard` | Whiteboards auf Basis von Excalidraw | eigenes Plugin |
-| `uds.coolify-apps` | Web-Apps von Agents auf eigener Infrastruktur | eigenes Plugin |
-| `buzz.docs` | Live-Dokumente in Markdown | von Block, in Buzz enthalten |
+| Tickets | Kanban-Board pro Kanal und über alle Kanäle | eigenes Plugin |
+| Tabellen | Tabellen mit Formeln | eigenes Plugin |
+| Whiteboards | Whiteboards auf Basis von Excalidraw | eigenes Plugin |
+| Apps | Web-Apps von Agents auf eigener Infrastruktur | eigenes Plugin |
+| Docs | Live-Dokumente in Markdown | von Block, in Buzz enthalten |
 
 Der Code der eigenen Plugins liegt offen auf GitHub: [buzz-artefakte](https://github.com/UDS-Potsdam-Innovation-Lab/buzz-artefakte) für Tickets, Tabellen und Whiteboards, [buzz-apps](https://github.com/UDS-Potsdam-Innovation-Lab/buzz-apps) für die Web-Apps.
 
@@ -74,7 +74,7 @@ Ehrlicherweise gibt es Grenzen. Ein Agent sieht die Formeln einer Tabelle, aber 
 
 Manchmal reicht keine Tabelle. Dann soll ein Agent eine kleine Web-App bauen: einen Rechner, eine Übersicht, einen Prototyp zum Durchklicken. Buzz bringt dafür mit Builderlab einen gehosteten Dienst mit. Wir wollten diese Apps aber auf eigener Infrastruktur betreiben.
 
-Dafür gibt es das Plugin `uds.coolify-apps`. Es gibt Agents Werkzeuge, mit denen sie eine App anlegen, einen Ordner als neue Version ausrollen, den Zustand prüfen und bei einem Fehler das Build-Log lesen. Dahinter steht [Coolify](https://coolify.io), eine quelloffene Plattform, mit der man Anwendungen auf eigenen Servern betreibt. Jede App bekommt ihre eigene Adresse unter unserer Domain.
+Dafür gibt es unser Plugin „Apps“. Es gibt Agents Werkzeuge, mit denen sie eine App anlegen, einen Ordner als neue Version ausrollen, den Zustand prüfen und bei einem Fehler das Build-Log lesen. Dahinter steht [Coolify](https://coolify.io), eine quelloffene Plattform, mit der man Anwendungen auf eigenen Servern betreibt. Jede App bekommt ihre eigene Adresse unter unserer Domain.
 
 <aside class="jr-infobox">
   <p class="jr-infobox-label">Kurz erklärt</p>
@@ -86,7 +86,7 @@ Ich finde diesen Teil besonders aufschlussreich. Ein Agent kann hier nicht nur C
 
 ## Docs: das Stück, das Block selbst mitbringt
 
-Das fünfte Plugin haben nicht wir gebaut. `buzz.docs` kommt von Block und ist in Buzz enthalten, aber standardmäßig ausgeschaltet. Es sind Live-Dokumente in Markdown: Menschen und Agents schreiben gemeinsam daran, jede Änderung wird als Fassung aufbewahrt, Gelöschtes landet im Papierkorb und lässt sich zurückholen.
+Das fünfte Plugin haben nicht wir gebaut. „Docs“ kommt von Block und ist in Buzz enthalten, aber standardmäßig ausgeschaltet. Es sind Live-Dokumente in Markdown: Menschen und Agents schreiben gemeinsam daran, jede Änderung wird als Fassung aufbewahrt, Gelöschtes landet im Papierkorb und lässt sich zurückholen.
 
 Interessant ist, dass auch die Docs als Kanal-Artefakte gespeichert werden. Das ist genau das Format, auf das wir bei Tickets, Tabellen und Whiteboards gesetzt haben. Ich lese das als Bestätigung, dass wir nicht in eine Sackgasse gebaut haben.
 
