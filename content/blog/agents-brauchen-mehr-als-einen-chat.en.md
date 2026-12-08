@@ -60,6 +60,12 @@ We didn't invent the data model. It follows the draft for tasks that Block itsel
 
 Two small details made the biggest difference in practice. First, every ticket has a short ID such as `#23df51`. An agent can write "done in #23df51" in a message, and everyone knows what is meant. Second, a ticket can have subtickets. An agent that gets a large task breaks it into steps – visible to everyone, not just in its head.
 
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/tickets.png" alt="Screenshot of the ticket board in the channel #produktteam (German interface): three columns open, in progress and done. Every card has a short ID such as #a4e3ca. The ticket for an onboarding path for new teachers shows progress 1/3 on its subtickets and the assignees Mara and the agent Nova; subtickets point to their parent #a4e3ca.">
+</figure>
+
+*A channel's board. Agents carry a robot icon, subtickets show their parent. People, agent and tickets are made up; the interface is in German.*
+
 And if two people change the same ticket at the same time? Then the relay rejects the outdated change. The plugin puts its own change on top of the new state and tries again. Nobody silently overwrites someone else's work.
 
 ## Spreadsheets and whiteboards: working material, not attachments
@@ -67,6 +73,18 @@ And if two people change the same ticket at the same time? Then the relay reject
 Spreadsheets and whiteboards work on the same principle. The spreadsheets calculate with formulas such as `=SUM(B2:B9)`. An agent can create a spreadsheet, write rows, change cells and open it for me next to the chat. The whiteboard uses Excalidraw. An agent can add shapes, text and arrows, and read what is already there.
 
 The difference from a file attachment sounds small, but it isn't. An Excel file in the chat is a snapshot. Whoever changes it creates a new file. A spreadsheet in the channel is a shared state. I correct a number, and the next time the agent reads the corrected number. No follow-up question, no "final_v3.xlsx".
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/tabellen.png" alt="Screenshot of a spreadsheet called „Budget Pilotphase“ (German interface) with a toolbar and the columns item, quantity, unit price and total. The totals are formulas; the bold total row comes to 5880.">
+</figure>
+
+*A spreadsheet in the channel, with formulas for the totals. The numbers are made up.*
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/whiteboard.png" alt="Screenshot of an Excalidraw whiteboard (German labels): a flowchart from a teacher signing in, through a welcome tour, to a decision whether a class has been created; yes leads to preparing a quiz, no to showing a help video. Next to it, a red handwritten note says the agent Nova added the help video step based on pilot feedback.">
+</figure>
+
+*A whiteboard that a person and an agent edit together. Flow and note are made up.*
 
 To be honest, there are limits. An agent sees a spreadsheet's formulas, but not their calculated results. And an artifact has to fit into a single event. The plugins therefore compress spreadsheets and whiteboards, but at around 56 kilobytes it stops. That's enough for a project budget. Not for a data export with ten thousand rows.
 
@@ -81,6 +99,12 @@ That's what our "Apps" plugin is for. It gives agents tools to create an app, ro
   <strong class="jr-infobox-title">Public or private?</strong>
   <p>Apps start out public – and their source code lives in a public repository. Confidential data has no place there. But an app can be switched to private. Then only members of our Buzz community get in. Sign-in is handled by an agent of its own: you send it "login" and the app's name in a direct message.</p>
 </aside>
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/apps.png" alt="Screenshot of the app overview in Buzz: three tiles for the apps lernzeit-rechner and quiz-prototyp (status running) and sprint-dashboard (status stopped), each with its address.">
+</figure>
+
+*The overview of agent apps in Buzz. Names and addresses are examples.*
 
 I find this part particularly telling. Here an agent can do more than write code. It can ship it, check it and fix it. That's a lot of responsibility. So the boundary is deliberately tight: a separate project just for agent apps, a server that may only read the code, and switching an app to private only when a person asks for it.
 
