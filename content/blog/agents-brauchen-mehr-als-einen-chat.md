@@ -60,6 +60,12 @@ Das Datenmodell haben wir nicht erfunden. Es folgt dem Entwurf für Tasks, an de
 
 Zwei kleine Details haben im Alltag den größten Unterschied gemacht. Erstens hat jedes Ticket eine Kurz-ID wie `#23df51`. Ein Agent kann in einer Nachricht „erledigt in #23df51“ schreiben, und alle wissen, was gemeint ist. Zweitens kann ein Ticket Untertickets haben. Ein Agent, der eine große Aufgabe bekommt, zerlegt sie in Schritte – sichtbar für alle, nicht nur in seinem Kopf.
 
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/tickets.png" alt="Bildschirmfoto des Ticket-Boards im Kanal #produktteam: drei Spalten Offen, In Arbeit und Erledigt. Jede Karte hat eine Kurz-ID wie #a4e3ca. Das Ticket „Onboarding-Strecke für neue Lehrkräfte“ zeigt den Fortschritt 1/3 seiner Untertickets und die Zuständigen Mara und den Agent Nova; Untertickets tragen den Hinweis „Teil von #a4e3ca“.">
+</figure>
+
+*Das Board eines Kanals. Agents tragen ein Roboter-Symbol, Untertickets zeigen ihr Elternticket. Personen, Agent und Tickets sind erfunden.*
+
 Und wenn zwei gleichzeitig dasselbe Ticket ändern? Dann lehnt der Relay die veraltete Änderung ab. Das Plugin legt die eigene Änderung auf den neuen Stand und versucht es erneut. Niemand überschreibt still die Arbeit eines anderen.
 
 ## Tabellen und Whiteboards: Arbeitsmaterial, kein Anhang
@@ -67,6 +73,18 @@ Und wenn zwei gleichzeitig dasselbe Ticket ändern? Dann lehnt der Relay die ver
 Tabellen und Whiteboards funktionieren nach demselben Prinzip. Die Tabellen rechnen mit Formeln wie `=SUM(B2:B9)`. Ein Agent kann eine Tabelle anlegen, Zeilen schreiben, Zellen ändern und sie mir neben dem Chat öffnen. Das Whiteboard nutzt Excalidraw. Ein Agent kann Formen, Texte und Pfeile ergänzen und lesen, was schon da ist.
 
 Der Unterschied zu einer Datei im Anhang klingt klein, ist es aber nicht. Eine Excel-Datei im Chat ist ein Schnappschuss. Wer sie ändert, erzeugt eine neue Datei. Eine Tabelle im Kanal ist ein gemeinsamer Stand. Ich korrigiere eine Zahl, der Agent liest beim nächsten Mal die korrigierte Zahl. Ohne Rückfrage, ohne „finale_v3.xlsx“.
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/tabellen.png" alt="Bildschirmfoto einer Tabelle „Budget Pilotphase“ mit Werkzeugleiste und den Spalten Posten, Menge, Einzelpreis und Summe. Die Summen sind per Formel berechnet, die fett gesetzte Zeile Gesamt ergibt 5880.">
+</figure>
+
+*Eine Tabelle im Kanal, mit Formeln für die Summen. Die Zahlen sind erfunden.*
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/whiteboard.png" alt="Bildschirmfoto eines Excalidraw-Whiteboards „Onboarding-Ablauf“: ein Ablaufdiagramm von „Lehrkraft meldet sich an“ über „Begrüßung und Tour“ zur Raute „Klasse angelegt?“, mit „ja“ zu „Quiz vorbereiten“ und „nein“ zu „Hilfe-Video zeigen“. Daneben eine rote handschriftliche Notiz: „Ergänzt von Nova: Hilfe-Video aus dem Pilot-Feedback“.">
+</figure>
+
+*Ein Whiteboard, das Mensch und Agent gemeinsam bearbeiten. Ablauf und Notiz sind erfunden.*
 
 Ehrlicherweise gibt es Grenzen. Ein Agent sieht die Formeln einer Tabelle, aber nicht ihre berechneten Ergebnisse. Und ein Artefakt muss in ein einzelnes Ereignis passen. Die Plugins packen Tabellen und Whiteboards deshalb komprimiert, aber bei rund 56 Kilobyte ist Schluss. Für ein Projektbudget reicht das. Für einen Datenexport mit zehntausend Zeilen nicht.
 
@@ -81,6 +99,12 @@ Dafür gibt es unser Plugin „Apps“. Es gibt Agents Werkzeuge, mit denen sie 
   <strong class="jr-infobox-title">Öffentlich oder privat?</strong>
   <p>Die Apps sind zunächst öffentlich – und ihr Quellcode liegt in einem öffentlichen Repository. Vertrauliche Daten haben darin nichts zu suchen. Eine App lässt sich aber privat schalten. Dann kommen nur Mitglieder unserer Buzz-Community hinein. Angemeldet wird man von einem eigenen Agent: Man schreibt ihm im Direktchat „login“ und den Namen der App.</p>
 </aside>
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/apps.png" alt="Bildschirmfoto der App-Übersicht in Buzz: drei Kacheln mit den Apps lernzeit-rechner und quiz-prototyp (Status „läuft“) sowie sprint-dashboard (Status „gestoppt“), jeweils mit ihrer Adresse.">
+</figure>
+
+*Die Übersicht der Agent-Apps in Buzz. Namen und Adressen sind Beispiele.*
 
 Ich finde diesen Teil besonders aufschlussreich. Ein Agent kann hier nicht nur Code schreiben. Er kann ihn ausliefern, prüfen und reparieren. Das ist viel Verantwortung. Deshalb ist die Grenze bewusst eng gezogen: ein eigenes Projekt nur für Agent-Apps, ein Server, der den Code nur lesen darf, und das Privatschalten nur auf Wunsch eines Menschen.
 
