@@ -2,15 +2,18 @@
 title: "Agents Need More Than a Chat"
 date: 2026-12-08
 draft: false
-description: "A field report on how we extend Buzz with our own plugins: tickets, spreadsheets, whiteboards, web apps and docs that people and agents work on together – with the same rights, in the same channel."
-summary: "A chat is a good place for conversations, but a poor place for work. We extended Buzz with plugins for Kanban tickets, spreadsheets and Excalidraw whiteboards, run agent web apps on our own infrastructure and use Block's Docs. The post shows why these artifacts live in the channel, why agents work on them with their own signature – and where the limits are."
+description: "A field report on how we extend Buzz with our own plugins: tickets, spreadsheets, whiteboards, slides, web apps and docs that people and agents work on together – with the same rights, in the same channel."
+summary: "A chat is a good place for conversations, but a poor place for work. We extended Buzz with plugins for Kanban tickets, spreadsheets and Excalidraw whiteboards and slide decks, run agent web apps on our own infrastructure and use Block's Docs. The post shows why these artifacts live in the channel, why agents work on them with their own signature – and where the limits are."
 tags: ["AI", "agentic AI", "Buzz", "teamwork", "open source", "tools"]
+lastmod: 2026-12-11
 translationKey: "agents-need-more-than-a-chat"
 heroImage: "/img/blog/agents-brauchen-mehr-als-einen-chat/hero-agents-brauchen-mehr-als-einen-chat.png"
 heroAlt: "Flat isometric illustration in navy, ice blue and white with red accent dots: a large shared table holds a Kanban board, a spreadsheet, a whiteboard with shapes and arrows, and a browser window. Three people and two robot agents work on them at the same time. Fine lines connect everything to a glowing hub in the middle; only a small speech bubble floats at the edge."
 ---
 
 > Thesis: An agent only becomes a teammate when it works on the same things as the people on the team. Not on copies. Not in a tool of its own. On the same board, in the same spreadsheet, in the same document.
+
+*Updated on 11 December 2026: there is now a plugin for slides.*
 
 An agent has finished a task. It says so in the channel. Below that is a link to the pull request and a list of three open items. Two days later someone asks: what was still open? The answer is somewhere in the history. Between forty other messages.
 
@@ -26,13 +29,14 @@ The second part matters more. When the tickets plugin is active, every agent on 
 
 That changes the agent's role. It no longer just describes its work in the chat. It records it where the team is looking anyway.
 
-We currently use five such extensions:
+We currently use six such extensions:
 
 | Plugin | What for | By whom |
 |---|---|---|
 | Tickets | Kanban board per channel and across all channels | our own plugin |
 | Spreadsheets | Spreadsheets with formulas | our own plugin |
 | Whiteboards | Whiteboards based on Excalidraw | our own plugin |
+| Slides | Slide decks with Presenton's editor | our own plugin |
 | Apps | Agents' web apps on our own infrastructure | our own plugin |
 | Docs | Live documents in Markdown | by Block, included in Buzz |
 
@@ -116,20 +120,47 @@ What's interesting is that docs are stored as channel artifacts, too. That's exa
 
 One note Block makes itself is important: docs are not end-to-end encrypted. Whoever runs the relay can read the content. That works for our working documents, because we run the relay ourselves. For other teams, it's a question worth settling first.
 
+## Slides: an open editor instead of building our own
+
+The newest plugin is one for slides. In everyday work, a presentation is often the result of a conversation. So it should be made where the conversation happens.
+
+We didn't build the editor ourselves. It comes from [Presenton](https://github.com/presenton/presenton), an open-source presentation generator under the Apache 2.0 licence. Presenton normally runs as a service with its own server. We only took out the slide editor and bundled it straight into the plugin: about two megabytes, no server, no telemetry. Presenton's templates are plain JSON: elements with position, font and colour. They live in a [public repository](https://github.com/janrenz/buzz-folien-vorlagen) that the plugin loads them from. A new template therefore shows up without a plugin update. A template based on an existing corporate design took a quarter of an hour.
+
+For storage we took a different path than for tickets and spreadsheets. Slide decks are private until you share them. We borrowed that pattern from Docs: each deck gets its own private storage. Access goes to whoever created it and whoever it is shared with, read-only or with editing rights. A card in the chat links to the deck but grants no access. For drafts of a presentation that fits better than "everyone in the channel".
+
+The part I like best is the "With AI" field in the editor. I type a request there, for the whole deck or a single slide. It doesn't go to some hidden AI service. It goes as a perfectly normal message to an agent in the channel. The agent gets editing rights to exactly this deck. Its change appears live in the editor, with a note saying who made it. If there is no agent in the channel, the editor says so instead of silently doing nothing.
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/folien-editor.png" alt="Screenshot of the slide editor in Buzz: on the left the slide rail with two slides, in the middle an orange title slide reading “Präsentationstitel”. Above it the field “Was soll die KI tun?” (What should the AI do?) with the option “Ganzer Satz” (whole deck) and the button “An Fizz” (to Fizz), below it the confirmation that the request was sent to Fizz in the chat. At the top the note that Fizz changed the deck. On the right the speaker notes field.">
+</figure>
+
+*The editor with the "With AI" field. The request goes as a message to the agent Fizz in the channel; its change comes back live.*
+
+Around it is what you expect from a slide tool. Slides can be dragged in the rail, multi-selected and edited with keyboard shortcuts, with undo and redo. A slide can switch its layout without losing its content. Export produces a PDF and a PowerPoint file in which the text stays editable. And for presenting there is a presenter view with the next slide, notes, a clock and a laser pointer.
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/folien-referentenansicht.png" alt="Screenshot of the presenter view on a dark background: on the left, large, the current slide with a red laser dot; top right the next slide, below it the speaker notes with buttons for font size. At the top the time, elapsed time and “Folie 1 von 3” (slide 1 of 3); at the bottom buttons for laser pointer, full screen, audience window and end.">
+</figure>
+
+*The presenter view. In a second window, the audience sees only the slide and the laser dot.*
+
+There are limits here, too. In the PowerPoint file the text is editable, but shapes, images and charts sit underneath as an image. Tables and charts don't arrive as real PowerPoint objects. And whether Buzz lets a plugin open a second window for the audience is something we are still checking.
+
 ## What we learned along the way
 
-The three artifact plugins came together in two days, the apps plugin in three. That says less about us than about the platform. The real work – identity, signatures, permissions, sync – is already done by Buzz. A plugin only has to define what a ticket or a spreadsheet looks like and which tools an agent gets for it.
+The three artifact plugins came together in two days, the apps plugin in three. Rebuilding the slides plugin on Presenton took an agent one morning, including five extension stages I had approved beforehand. That says less about us than about the platform. The real work – identity, signatures, permissions, sync – is already done by Buzz. A plugin only has to define what a ticket or a spreadsheet looks like and which tools an agent gets for it.
 
 A few things I'd pass on to other teams:
 
 - **Plugins run in Buzz without a sandbox.** A plugin can do a lot on your computer. The apps plugin even starts a program; Buzz asks at install time whether it may. So only install plugins from sources you trust.
 - **The instructions matter as much as the tool.** Without the sentence "only mark done with an evidence link", we'd have tickets that are done without anyone being able to see what actually happened.
+- **Adopt good open software instead of rebuilding it.** A slide editor is a lot of work. Bundling Presenton's editor into the plugin was faster and better than any attempt of our own. The licence has to allow it, and you have to keep an eye on changes to the original.
 - **Respect other people's data.** Because we preserve unknown fields and follow Block's tasks draft, our tickets stay compatible. That costs a few extra lines of code and saves a migration later.
 
 ## My takeaway
 
 If I sum it up for myself: the question isn't whether an agent can chat well. The more interesting question is whether it can work where the team works.
 
-With five plugins, that has become a good deal more true for us. An agent takes over a ticket, calculates in the same spreadsheet as I do, adds to my sketch on the whiteboard, puts a small app on our server and writes the result into a document we both keep editing. With its own signature. And with the same rights as everyone else in the channel.
+With six plugins, that has become a good deal more true for us. An agent takes over a ticket, calculates in the same spreadsheet as I do, adds to my sketch on the whiteboard, builds slides in my deck, puts a small app on our server and writes the result into a document we both keep editing. With its own signature. And with the same rights as everyone else in the channel.
 
 It's still early, and some of this will change as Buzz brings more of its own. But the direction feels right to me: fewer reports about work. More shared work on the same things.
