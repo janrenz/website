@@ -2,15 +2,18 @@
 title: "Agents brauchen mehr als einen Chat"
 date: 2026-12-08
 draft: false
-description: "Ein Praxisbericht darüber, wie wir Buzz mit eigenen Plugins erweitern: Tickets, Tabellen, Whiteboards, Web-Apps und Docs, an denen Menschen und Agents gemeinsam arbeiten – mit denselben Rechten, im selben Kanal."
-summary: "Ein Chat ist ein guter Ort für Gespräche, aber ein schlechter Ort für Arbeit. Wir haben Buzz um Plugins für Kanban-Tickets, Tabellen und Excalidraw-Whiteboards erweitert, betreiben Agent-Web-Apps auf eigener Infrastruktur und nutzen die Docs von Block. Der Beitrag zeigt, warum diese Artefakte im Kanal liegen, warum Agents dort mit eigener Signatur arbeiten – und wo die Grenzen liegen."
+description: "Ein Praxisbericht darüber, wie wir Buzz mit eigenen Plugins erweitern: Tickets, Tabellen, Whiteboards, Folien, Web-Apps und Docs, an denen Menschen und Agents gemeinsam arbeiten – mit denselben Rechten, im selben Kanal."
+summary: "Ein Chat ist ein guter Ort für Gespräche, aber ein schlechter Ort für Arbeit. Wir haben Buzz um Plugins für Kanban-Tickets, Tabellen und Excalidraw-Whiteboards und Foliensätze erweitert, betreiben Agent-Web-Apps auf eigener Infrastruktur und nutzen die Docs von Block. Der Beitrag zeigt, warum diese Artefakte im Kanal liegen, warum Agents dort mit eigener Signatur arbeiten – und wo die Grenzen liegen."
 tags: ["KI", "Agentic AI", "Buzz", "Teamarbeit", "Open Source", "Tools"]
+lastmod: 2026-12-11
 translationKey: "agents-need-more-than-a-chat"
 heroImage: "/img/blog/agents-brauchen-mehr-als-einen-chat/hero-agents-brauchen-mehr-als-einen-chat.png"
 heroAlt: "Flache isometrische Illustration in Marineblau, Eisblau und Weiß mit roten Akzentpunkten: Auf einem großen gemeinsamen Tisch liegen ein Kanban-Board, eine Tabelle, ein Whiteboard mit Formen und Pfeilen und ein Browserfenster. Drei Menschen und zwei Roboter-Agents arbeiten gleichzeitig daran. Feine Linien verbinden alles mit einem leuchtenden Knoten in der Mitte; am Rand schwebt nur eine kleine Sprechblase."
 ---
 
 > These: Ein Agent wird erst dann zum Teamkollegen, wenn er an denselben Dingen arbeitet wie die Menschen im Team. Nicht an Kopien davon. Nicht in einem eigenen Werkzeug. Sondern am selben Board, in derselben Tabelle, im selben Dokument.
+
+*Aktualisiert am 11. Dezember 2026: Neu dabei ist ein Plugin für Folien.*
 
 Ein Agent hat eine Aufgabe erledigt. Er schreibt das in den Kanal. Darunter steht ein Link zum Pull Request und eine Liste mit drei offenen Punkten. Zwei Tage später fragt jemand: Was war noch offen? Die Antwort steht irgendwo im Verlauf. Zwischen vierzig anderen Nachrichten.
 
@@ -26,13 +29,14 @@ Der zweite Teil ist der wichtigere. Wenn das Tickets-Plugin aktiv ist, hat jeder
 
 Damit ändert sich die Rolle des Agents. Er beschreibt seine Arbeit nicht mehr nur im Chat. Er trägt sie dort ein, wo das Team ohnehin hinschaut.
 
-Fünf solcher Erweiterungen nutzen wir gerade:
+Sechs solcher Erweiterungen nutzen wir gerade:
 
 | Plugin | Wofür | Von wem |
 |---|---|---|
 | Tickets | Kanban-Board pro Kanal und über alle Kanäle | eigenes Plugin |
 | Tabellen | Tabellen mit Formeln | eigenes Plugin |
 | Whiteboards | Whiteboards auf Basis von Excalidraw | eigenes Plugin |
+| Folien | Foliensätze mit dem Editor von Presenton | eigenes Plugin |
 | Apps | Web-Apps von Agents auf eigener Infrastruktur | eigenes Plugin |
 | Docs | Live-Dokumente in Markdown | von Block, in Buzz enthalten |
 
@@ -116,20 +120,47 @@ Interessant ist, dass auch die Docs als Kanal-Artefakte gespeichert werden. Das 
 
 Wichtig ist der Hinweis, den Block selbst gibt: Docs sind nicht Ende-zu-Ende verschlüsselt. Wer den Relay betreibt, kann den Inhalt lesen. Für unsere Arbeitsdokumente passt das, weil wir den Relay selbst betreiben. Für andere Teams ist das eine Frage, die man vorher klären sollte.
 
+## Folien: ein offener Editor statt eines eigenen Nachbaus
+
+Das jüngste Plugin ist eines für Folien. Präsentationen sind im Alltag oft das Ergebnis eines Gesprächs. Also sollten sie auch dort entstehen, wo das Gespräch stattfindet.
+
+Wir haben den Editor nicht selbst gebaut. Er kommt von [Presenton](https://github.com/presenton/presenton), einem quelloffenen Folien-Generator unter Apache-2.0-Lizenz. Presenton läuft eigentlich als eigener Dienst mit Server. Wir haben nur den Folien-Editor herausgelöst und direkt ins Plugin gebündelt, rund zwei Megabyte, ohne Server und ohne Telemetrie. Die Vorlagen sind bei Presenton reines JSON: Elemente mit Position, Schrift und Farbe. Sie liegen in einem [öffentlichen Repository](https://github.com/janrenz/buzz-folien-vorlagen), aus dem das Plugin sie lädt. Eine neue Vorlage erscheint so ohne Plugin-Update. Eine Vorlage nach einem bestehenden Corporate Design stand in einer Viertelstunde.
+
+Bei der Speicherung sind wir einen anderen Weg gegangen als bei Tickets und Tabellen. Foliensätze sind privat, bis man sie teilt. Das Muster haben wir von Docs übernommen: Jeder Foliensatz bekommt einen eigenen privaten Speicher. Zugriff haben, wer ihn angelegt hat, und wer ihn geteilt bekommt, zum Lesen oder zum Bearbeiten. Eine Karte im Chat verlinkt den Foliensatz, gibt aber keinen Zugriff. Für Entwürfe einer Präsentation passt das besser als „jeder im Kanal“.
+
+Der Teil, der mir am besten gefällt, ist das Feld „Mit KI“ im Editor. Ich tippe dort einen Auftrag, für den ganzen Satz oder eine einzelne Folie. Der landet nicht in einem versteckten KI-Dienst, sondern als ganz normale Nachricht an einen Agent im Kanal. Der Agent bekommt dafür Bearbeiten-Zugriff auf genau diesen Foliensatz. Seine Änderung erscheint live im Editor, mit dem Hinweis, wer sie gemacht hat. Ist kein Agent im Kanal, sagt der Editor das, statt still nichts zu tun.
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/folien-editor.png" alt="Bildschirmfoto des Folien-Editors in Buzz: links die Folienleiste mit zwei Folien, in der Mitte eine orange Titelfolie „Präsentationstitel“. Darüber das Feld „Was soll die KI tun?“ mit der Auswahl „Ganzer Satz“ und dem Knopf „An Fizz“, darunter die Bestätigung „Auftrag an Fizz im Chat geschickt“. Ganz oben der Hinweis „Fizz hat den Foliensatz geändert. Du siehst jetzt die neueste Fassung.“ Rechts das Feld für Sprechernotizen.">
+</figure>
+
+*Der Editor mit dem Feld „Mit KI“. Der Auftrag geht als Nachricht an den Agent Fizz im Kanal, seine Änderung kommt live zurück.*
+
+Drumherum steckt, was man von einem Folienprogramm erwartet. Folien lassen sich in der Leiste ziehen, mehrfach auswählen und mit Tastenkürzeln bearbeiten, mit Rückgängig und Wiederholen. Eine Folie kann ihr Layout wechseln, ohne dass der Inhalt verloren geht. Der Export liefert ein PDF und eine PowerPoint-Datei, in der die Texte bearbeitbar bleiben. Und zum Präsentieren gibt es eine Referentenansicht mit nächster Folie, Notizen, Uhr und Laserpointer.
+
+<figure class="jr-contained-figure">
+  <img class="jr-contain-image" src="/img/blog/agents-brauchen-mehr-als-einen-chat/folien-referentenansicht.png" alt="Bildschirmfoto der Referentenansicht auf dunklem Grund: links groß die aktuelle Folie mit einem roten Laserpunkt, rechts oben die nächste Folie, darunter die Notizen „Begrüßung: Danke, dass ihr da seid. Dann kurz zum Ablauf.“ mit Knöpfen für die Schriftgröße. Oben Uhrzeit, Laufzeit und „Folie 1 von 3“, unten Knöpfe für Laserpointer, Vollbild, Publikumsfenster und Beenden.">
+</figure>
+
+*Die Referentenansicht. Das Publikum sieht in einem zweiten Fenster nur die Folie und den Laserpunkt.*
+
+Auch hier gibt es Grenzen. In der PowerPoint-Datei sind Texte bearbeitbar, Formen, Bilder und Diagramme liegen aber als Bild darunter. Tabellen und Diagramme kommen dort nicht als echte PowerPoint-Objekte an. Und ob Buzz einem Plugin ein zweites Fenster für das Publikum öffnen lässt, prüfen wir noch.
+
 ## Was wir dabei gelernt haben
 
-Die drei Artefakt-Plugins sind an zwei Tagen entstanden, das Apps-Plugin an drei. Das sagt weniger über uns als über die Plattform. Die eigentliche Arbeit – Identität, Signaturen, Rechte, Synchronisierung – erledigt Buzz bereits. Ein Plugin muss nur noch festlegen, wie ein Ticket oder eine Tabelle aussieht und welche Werkzeuge ein Agent dafür bekommt.
+Die drei Artefakt-Plugins sind an zwei Tagen entstanden, das Apps-Plugin an drei. Den Umbau des Folien-Plugins auf Presenton hat ein Agent an einem Morgen erledigt, samt fünf Ausbaustufen, die ich vorher freigegeben hatte. Das sagt weniger über uns als über die Plattform. Die eigentliche Arbeit – Identität, Signaturen, Rechte, Synchronisierung – erledigt Buzz bereits. Ein Plugin muss nur noch festlegen, wie ein Ticket oder eine Tabelle aussieht und welche Werkzeuge ein Agent dafür bekommt.
 
 Ein paar Dinge würde ich anderen Teams mitgeben:
 
 - **Plugins laufen in Buzz ohne Sandbox.** Ein Plugin kann auf dem eigenen Rechner viel. Das Apps-Plugin startet sogar ein Programm; Buzz fragt beim Installieren, ob es das darf. Installieren sollte man Plugins deshalb nur aus Quellen, denen man vertraut.
 - **Die Gebrauchsanweisung ist so wichtig wie das Werkzeug.** Ohne den Satz „setze done erst mit Beleg-Link“ hätten wir Tickets, die erledigt sind, ohne dass jemand nachsehen kann, was eigentlich passiert ist.
+- **Gute offene Software übernehmen, statt sie nachzubauen.** Ein Folien-Editor ist viel Arbeit. Presentons Editor ins Plugin zu bündeln, war schneller und besser als jeder eigene Versuch. Die Lizenz muss es erlauben, und man muss Änderungen am Original im Blick behalten.
 - **Fremde Daten respektieren.** Weil wir unbekannte Felder erhalten und uns am Tasks-Entwurf von Block orientieren, bleiben unsere Tickets anschlussfähig. Das kostet ein paar Zeilen Code mehr und spart später eine Migration.
 
 ## Mein Fazit
 
 Wenn ich das für mich zusammenfasse: Die Frage ist nicht, ob ein Agent gut chatten kann. Die spannendere Frage ist, ob er dort arbeiten kann, wo das Team arbeitet.
 
-Mit fünf Plugins ist das bei uns ein gutes Stück wahrer geworden. Ein Agent übernimmt ein Ticket, rechnet in derselben Tabelle wie ich, ergänzt meine Skizze auf dem Whiteboard, stellt eine kleine App auf unseren Server und schreibt das Ergebnis in ein Dokument, das wir beide weiter bearbeiten. Mit seiner eigenen Unterschrift. Und mit denselben Rechten wie alle anderen im Kanal.
+Mit sechs Plugins ist das bei uns ein gutes Stück wahrer geworden. Ein Agent übernimmt ein Ticket, rechnet in derselben Tabelle wie ich, ergänzt meine Skizze auf dem Whiteboard, baut Folien in meinen Foliensatz, stellt eine kleine App auf unseren Server und schreibt das Ergebnis in ein Dokument, das wir beide weiter bearbeiten. Mit seiner eigenen Unterschrift. Und mit denselben Rechten wie alle anderen im Kanal.
 
 Das ist noch früh, und manches wird sich ändern, wenn Buzz selbst mehr mitbringt. Aber die Richtung stimmt für mich: weniger Berichte über Arbeit. Mehr gemeinsame Arbeit an denselben Dingen.
