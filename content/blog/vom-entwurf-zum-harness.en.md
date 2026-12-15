@@ -3,8 +3,8 @@ title: "From Mockup to Harness"
 date: 2026-12-15
 draft: false
 description: "Agentic development is shifting the roles in product teams. What happens to dev teams, why UX becomes more important – and why designers will draw fewer individual screens and do more to build the frame in which agents design."
-summary: "When agents produce code and interfaces, execution becomes cheap and judgement becomes scarce. Using examples from Anthropic, NVIDIA and the studio Diorama, this post looks at how development and UX are changing, what the abbreviation AX stands for, and why the time gained only reaches users if a team deliberately protects it."
-tags: ["AI", "Agentic AI", "UX", "AX", "Design", "Teamwork"]
+summary: "When agents produce code and interfaces, execution becomes cheap and judgement becomes scarce. Using examples from Anthropic, NVIDIA, KERN UX and the studio Diorama, this post looks at how development and UX are changing, what the abbreviation AX stands for, and why the time gained only reaches users if a team deliberately protects it."
+tags: ["AI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamwork"]
 translationKey: "from-mockup-to-harness"
 heroImage: "/img/blog/vom-entwurf-zum-harness/hero-vom-entwurf-zum-harness.png"
 heroAlt: "Flat isometric illustration in navy, ice blue and white with red accents: on the left, individual screen designs lie scattered. In the middle, screens travel along a track through three open gates with red checkpoints. On the right stands a small group of people, with a dotted red line leading from them back to the gates."
@@ -68,6 +68,12 @@ The better lever sits earlier: in the harness.
 You can already see what this looks like.
 
 **NVIDIA**, in the [guidelines for its Elements design system](https://nvidia.github.io/elements/docs/internal/guidelines/agent-harness), describes treating agent failures as a problem of the system. If an agent keeps misusing a component, the team does not write a better prompt. It writes a lint rule that prevents the mistake from then on.
+
+**KERN UX** shows that the idea also holds up in German public administration. [KERN](https://www.kern-ux.de/) is an open UX standard initiated by the states of Hamburg and Schleswig-Holstein. It does not just provide components. It also provides the rules that go with them. The [button page](https://www.kern-ux.de/komponenten/button), for example, says that every page contains only one primary button. That is written for people. But it is phrased so clearly that an agent can work with it too.
+
+And this is already happening. An [MCP server from the community](https://github.com/leonio/kern-ux-mcp) – not an official KERN offering – tells agents when to use each of 48 components and what to avoid. It generates the matching HTML and checks it for accessibility. A guideline to look up becomes a rule that takes effect while you build. That is exactly the step NVIDIA describes as well.
+
+To me, this is more than a technical detail. If agents are going to help build public online services, they should know the rules those services follow. Otherwise they will build something that merely looks decent.
 
 **Jakub Otcenas** of the studio Diorama calls the design system a "design harness" in a [first-hand report](https://tympanus.net/codrops/2026/11/01/design-systems-agents/). He treats the agent like an apprentice who is taught principles and taste. The results go into a rule book called `CONVENTIONS.md`. It also bans typical AI quirks, such as random dashed lines. He draws his line clearly, too: outsourcing all your thinking to agents is not a valid strategy.
 

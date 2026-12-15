@@ -3,8 +3,8 @@ title: "Vom Entwurf zum Harness"
 date: 2026-12-15
 draft: false
 description: "Agentische Entwicklung verschiebt die Rollen in Produktteams. Was mit Dev-Teams passiert, warum UX dabei wichtiger wird – und weshalb Designerinnen und Designer künftig weniger einzelne Screens zeichnen und mehr den Rahmen bauen, in dem Agenten gestalten."
-summary: "Wenn Agenten Code und Oberflächen erzeugen, wird Umsetzung billig und Urteilsvermögen knapp. Der Beitrag zeigt an Beispielen von Anthropic, NVIDIA und dem Studio Diorama, wie sich Entwicklung und UX verändern, was hinter dem Kürzel AX steckt und warum die gewonnene Zeit nur dann bei den Nutzenden ankommt, wenn ein Team sie bewusst schützt."
-tags: ["KI", "Agentic AI", "UX", "AX", "Design", "Teamarbeit"]
+summary: "Wenn Agenten Code und Oberflächen erzeugen, wird Umsetzung billig und Urteilsvermögen knapp. Der Beitrag zeigt an Beispielen von Anthropic, NVIDIA, KERN UX und dem Studio Diorama, wie sich Entwicklung und UX verändern, was hinter dem Kürzel AX steckt und warum die gewonnene Zeit nur dann bei den Nutzenden ankommt, wenn ein Team sie bewusst schützt."
+tags: ["KI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamarbeit"]
 translationKey: "from-mockup-to-harness"
 heroImage: "/img/blog/vom-entwurf-zum-harness/hero-vom-entwurf-zum-harness.png"
 heroAlt: "Flache isometrische Illustration in Marineblau, Eisblau und Weiß mit roten Akzentpunkten: Links liegen einzelne Bildschirmentwürfe verstreut. In der Mitte laufen Bildschirme auf einer Bahn durch drei offene Tore mit roten Prüfpunkten. Rechts steht eine kleine Gruppe von Menschen, von der eine gepunktete rote Linie zurück zu den Toren führt."
@@ -68,6 +68,12 @@ Der bessere Hebel liegt davor: im Harness.
 Wie das aussieht, lässt sich schon beobachten.
 
 **NVIDIA** beschreibt in den [Richtlinien für sein Designsystem Elements](https://nvidia.github.io/elements/docs/internal/guidelines/agent-harness), dass Fehler von Agenten als Problem des Systems behandelt werden. Verwendet ein Agent einen Baustein immer wieder falsch, schreibt das Team keinen besseren Prompt. Es schreibt eine Prüfregel, die den Fehler künftig verhindert.
+
+**KERN UX** zeigt, dass dieser Gedanke auch in der deutschen Verwaltung trägt. [KERN](https://www.kern-ux.de/) ist ein offener UX-Standard, den Hamburg und Schleswig-Holstein angestoßen haben. Er liefert nicht nur Komponenten. Er liefert auch die Regeln dazu. Beim [Button](https://www.kern-ux.de/komponenten/button) steht zum Beispiel: Jede Seite enthält nur einen primären Button. Das ist für Menschen geschrieben. Aber es ist so klar formuliert, dass auch ein Agent damit arbeiten kann.
+
+Und das passiert bereits. Ein [MCP-Server aus der Community](https://github.com/leonio/kern-ux-mcp) – kein offizielles KERN-Angebot – stellt Agenten zu 48 Komponenten bereit, wann man sie einsetzt und was man besser lässt. Er erzeugt das passende HTML und prüft es auf Barrierefreiheit. Aus einer Richtlinie zum Nachlesen wird so eine Regel, die beim Bauen wirkt. Genau das ist der Schritt, den auch NVIDIA beschreibt.
+
+Für mich ist das mehr als ein technisches Detail. Wenn Agenten künftig an Online-Diensten der Verwaltung mitbauen, sollten sie deren Regeln kennen. Sonst bauen sie irgendetwas, das nur ordentlich aussieht.
 
 **Jakub Otcenas** vom Studio Diorama nennt das Designsystem in einem [Erfahrungsbericht](https://tympanus.net/codrops/2026/11/01/design-systems-agents/) einen „design harness“. Er behandelt den Agenten wie einen Lehrling, dem man Prinzipien und Geschmack beibringt. Was dabei herauskommt, steht in einem Regelbuch namens `CONVENTIONS.md`. Darin stehen auch Verbote für typische KI-Marotten, zum Beispiel wahllos gestrichelte Linien. Seine Grenze zieht er ebenfalls klar: Das ganze Denken an Agenten auszulagern, sei keine Strategie.
 
