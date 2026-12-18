@@ -89,9 +89,13 @@ Jeder Beitrag hat **vier Bilder: hell, dunkel und je einen Hover-Zustand**
 | `papier-dunkel-hover.webp` | `heroImageDarkHover` |
 
 `layouts/partials/jr/hero-img.html` blendet die Dunkel-Variante im dunklen
-Modus und den Hover-Zustand beim Darüberfahren ein. Hover-Zustände nur, wo
-das Motiv eine kleine Handlung hergibt (Tür leuchtet auf, Schublade öffnet
-sich); sonst reicht die leichte 3D-Neigung, die alle Karten haben.
+Modus und den Hover-Zustand beim Darüberfahren ein; dazu neigt sich jede
+Karte leicht in 3D. Der Hover-Zustand ist eine kleine Handlung im selben
+Bild (Tür leuchtet auf, Schublade öffnet sich, Karten fliegen weiter), nie
+ein anderes Motiv, sonst springt das Überblenden. Auf Geräten ohne Maus
+(Handy, Tablet) löst `assets/js/scroll-hover.js` denselben Zustand beim
+Scrollen aus, sobald ein Bild durch die Bildschirmmitte läuft; der Avatar
+zwinkert dort ab und zu.
 
 Erzeugt werden die Bilder mit dem Skill `gemini-image` (janrenz/skills),
 Modell `gemini-3.1-flash-image`. Bewährte Prompts:
