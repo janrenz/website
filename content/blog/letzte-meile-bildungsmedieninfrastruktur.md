@@ -5,8 +5,9 @@ description: "Warum die technische letzte Meile digitaler Bildungsmedien mehr br
 summary: "Bildungsmedieninfrastruktur entscheidet sich nicht nur an Schnittstellen und Plattformen, sondern dort, wo Lehrkräfte und Lernende tatsächlich arbeiten: auf persönlichen Geräten, an digitalen Tafeln und im Zusammenspiel des Klassenraums."
 tags: ["Bildungsinfrastruktur", "Bildungsmedien", "Apps", "PWA", "Digitale Tafeln"]
 translationKey: "last-mile-educational-media-infrastructure"
-heroImage: "/img/blog/letzte-meile-bildungsmedien/hero-last-mile-classroom.png"
-heroAlt: "Abstrakte Infografik zur technischen letzten Meile digitaler Bildungsmedien: Plattformdienste verbinden sich über eine rote Übergangsachse mit persönlichen Geräten, Datei-Karten, Stift- und Touch-Interaktion sowie einer digitalen Tafel im Klassenraum."
+heroImage: "/img/blog/letzte-meile-bildungsmedien/papier-hell.webp"
+heroImageDark: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel.webp"
+heroAlt: "Papierdiorama zur technischen letzten Meile digitaler Bildungsmedien: Plattformdienste verbinden sich über eine rote Übergangsachse mit persönlichen Geräten, Datei-Karten, Stift- und Touch-Interaktion sowie einer digitalen Tafel im Klassenraum."
 ---
 
 *Ein erster Beitrag zur letzten Meile der Bildungsmedieninfrastruktur — mit Blick auf Geräte, Betriebssysteme, native Apps, digitale Tafeln und den vernetzten Klassenraum.*

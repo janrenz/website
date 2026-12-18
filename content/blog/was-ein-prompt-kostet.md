@@ -6,8 +6,11 @@ description: "KI schlechtzureden hilft niemandem. Aber wer sie nutzt, sollte wis
 summary: "Jede KI-Anfrage verbraucht Strom, Wasser und Rechenzeit – wie viel, hängt stark von Modell, Anbieter und Nutzung ab. Ein Überblick über die Studienlage, warum Agenten-Workflows besonders viele Tokens verbrauchen, konkrete Wege, Tokens zu sparen, warum Modelle und Anbieter sich deutlich unterscheiden, und wann lokale Modelle mit eigenem Ökostrom die bessere Wahl sind."
 tags: ["KI", "Nachhaltigkeit", "Klimaschutz", "Agentic AI", "Infrastruktur", "Digitale Souveränität"]
 translationKey: "what-a-prompt-really-costs"
-heroImage: "/img/blog/was-ein-prompt-kostet/hero-was-ein-prompt-kostet.png"
-heroAlt: "Abstrakte Editorial-Illustration eines Rechenzentrums, aus dessen Kühltürmen Chat-Sprechblasen statt Dampf aufsteigen; im Vordergrund verbindet eine Stromleitung das Rechenzentrum mit einer kleinen Solaranlage."
+heroImage: "/img/blog/was-ein-prompt-kostet/papier-hell.webp"
+heroImageDark: "/img/blog/was-ein-prompt-kostet/papier-dunkel.webp"
+heroImageHover: "/img/blog/was-ein-prompt-kostet/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/was-ein-prompt-kostet/papier-dunkel-hover.webp"
+heroAlt: "Papierdiorama eines Rechenzentrums, aus dessen Kühltürmen Chat-Sprechblasen statt Dampf aufsteigen; im Vordergrund verbindet eine Stromleitung das Rechenzentrum mit einer kleinen Solaranlage."
 ---
 
 > These: KI schlechtzureden hilft niemandem weiter. Aber wer sie nutzt, sollte wissen, was ein Prompt tatsächlich kostet – und danach handeln.

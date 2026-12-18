@@ -6,8 +6,9 @@ description: "AIS.chat runs in the browser. What happens when you put a native p
 summary: "In three days, AI agents built a native client for AIS.chat: AIS.ChatCraft. The post shows what such a client can add on one's own computer – searchable history, documents, worksheets and H5P quizzes, Word, PDF, Excel and calendar export, approvals with a trust check, pupils' names that never leave the device – and names the limits: no interface for teachers, no tool calls, token points, and the question of what may leave the device."
 tags: ["AI", "AIS", "AIS.chat", "School", "Privacy", "Agentic AI", "Open Source"]
 translationKey: "an-app-for-ais-chat"
-heroImage: "/img/blog/eine-app-fuer-ais-chat/hero-eine-app-fuer-ais-chat.png"
-heroAlt: "Flat isometric vector illustration in navy, ice blue and white with red accent dots: on the left an open laptop whose screen holds stacked document cards, a whiteboard with sticky notes and a mind map, and a small shield. In the middle a translucent filter pane that small data cards pass through; some first receive a blank tag as a placeholder, and red dots mark the checkpoints. On the right a large cloud of stacked server blocks, connected to the laptop only by a thin bundle of fine lines. Along the bottom, faint school buildings and a node network."
+heroImage: "/img/blog/eine-app-fuer-ais-chat/papier-hell.webp"
+heroImageDark: "/img/blog/eine-app-fuer-ais-chat/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accent dots: on the left an open laptop whose screen holds stacked document cards, a whiteboard with sticky notes and a mind map, and a small shield. In the middle a translucent filter pane that small data cards pass through; some first receive a blank tag as a placeholder, and red dots mark the checkpoints. On the right a large cloud of stacked server blocks, connected to the laptop only by a thin bundle of fine lines. Along the bottom, faint school buildings and a node network."
 ---
 
 > Thesis: A chat in the browser is a good start. But the more interesting things happen before sending and after the answer – and that needs a place on one's own computer.

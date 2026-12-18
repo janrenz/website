@@ -5,8 +5,11 @@ description: "Agenten suchen statt Menschen. Generative KI braucht Inhalte, kein
 summary: "Bildungsmediatheken wie MUNDO wurden für Menschen gebaut, die eine Suchmaske bedienen. Diese Menschen suchen zunehmend über KI-Assistenten und Agenten. Die Oberfläche wird zur Nische, die Sammlungen dahinter werden wichtiger: als per MCP nutzbare Bausteine. Was fehlt, ist eine offene, kontextualisierte Suche, die den Kontext der Lehrkraft kennt, ohne ihn an eine Plattform abzugeben. Mit interaktivem Prototyp."
 tags: ["Bildungsmedien", "KI", "MCP", "Agentic AI", "Digitale Souveränität", "Lerninfrastruktur"]
 translationKey: "are-media-libraries-obsolete"
-heroImage: "/img/blog/sind-mediatheken-ein-auslaufmodell/hero-mediathek-bausteine.png"
-heroAlt: "Redaktionelle Illustration auf dunkelblauem Grund: Aus einem klassischen Karteischrank wird eine Schublade gezogen, Karteikarten fliegen heraus und werden zu Bausteinen. Die Bausteine mit Symbolen für Video, Text, Qualitätsprüfung, Metadaten, Vernetzung und Lizenz sind über eine rote Achse verbunden, darüber schwebt eine Lupe mit Reglern für den Kontext. Rote Leitungen führen von den Bausteinen zu einem Chat-Assistenten, einer Lernplattform und generativer KI."
+heroImage: "/img/blog/sind-mediatheken-ein-auslaufmodell/papier-hell.webp"
+heroImageDark: "/img/blog/sind-mediatheken-ein-auslaufmodell/papier-dunkel.webp"
+heroImageHover: "/img/blog/sind-mediatheken-ein-auslaufmodell/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/sind-mediatheken-ein-auslaufmodell/papier-dunkel-hover.webp"
+heroAlt: "Papierdiorama: Aus einem klassischen Karteischrank wird eine Schublade gezogen, Karteikarten fliegen heraus und werden zu Bausteinen. Die Bausteine mit Symbolen für Video, Text, Qualitätsprüfung, Metadaten, Vernetzung und Lizenz sind über eine rote Achse verbunden, darüber schwebt eine Lupe mit Reglern für den Kontext. Rote Leitungen führen von den Bausteinen zu einem Chat-Assistenten, einer Lernplattform und generativer KI."
 ---
 
 > These: Die Mediathek als Ort, an den Lehrkräfte zum Suchen gehen, wird zum Nischenprodukt. Die Sammlungen dahinter werden dagegen wichtiger als je zuvor – als Bausteine, die Agenten und generative KI nutzen. Was noch fehlt, ist eine offene, kontextualisierte Suche, die selbst wieder ein Baustein ist.

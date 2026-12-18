@@ -6,7 +6,8 @@ description: "Warum Betrieb auch im Cloud-Zeitalter das unterschätzte Fundament
 summary: "Cloud verändert, wer Betrieb übernimmt – nicht, ob Betrieb gebraucht wird. Ein Beitrag über Provider-Verantwortung, BSI Grundschutz und C5, schnelle Sicherheits-Rollouts im KI-Zeitalter, das Projekt PCI und warum gute Cloud nie teurer sein darf als eine gleichwertige On-Prem-Lösung."
 tags: ["Cloud", "IT-Sicherheit", "Digitale Souveränität", "Infrastruktur", "Betrieb"]
 translationKey: "operations-in-the-cloud-era"
-heroImage: "/img/blog/betrieb-im-cloud-zeitalter/hero-betrieb-fundament.png"
+heroImage: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell.webp"
+heroImageDark: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel.webp"
 heroAlt: "Eine Wolke, verbunden über einen roten Stamm mit vier Bausteinen: Sicherheit (Schild mit Häkchen), Vernetzung (Knotenpunkte), Monitoring (Pulskurve) und Wiederherstellung (Kreispfeil mit Wolke)."
 ---
 

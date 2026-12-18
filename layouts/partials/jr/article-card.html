@@ -10,7 +10,7 @@
   <a class="jr-card-link" href="{{ $href }}"{{ with $p.Params.externalUrl }} target="_blank" rel="external"{{ end }}>
     {{- with $p.Params.heroImage }}
       <div class="jr-card-media">
-        <img src="{{ . | safeURL }}" alt="{{ $p.Params.heroAlt | default $p.Title }}" loading="{{ if $featured }}eager{{ else }}lazy{{ end }}" decoding="async" />
+        {{ partial "jr/hero-img.html" (dict "page" $p "loading" (cond $featured "eager" "lazy")) }}
       </div>
     {{- else }}
       <div class="jr-card-media jr-card-media--empty" aria-hidden="true"><span>{{ substr $p.Title 0 1 }}</span></div>

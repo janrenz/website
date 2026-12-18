@@ -6,8 +6,11 @@ description: "Wenn eine Lehrkraft eine Recherche an einen KI-Assistenten delegie
 summary: "Automatisierte Zugriffe machen inzwischen die Mehrheit des HTML-Traffics aus, und ein wachsender Teil davon entsteht, während ein Mensch auf eine Antwort wartet. Der Beitrag unterscheidet drei Zugangswege für solche Agenten – eine Werkzeugschnittstelle über MCP, ein maschinenlesbares Ausgabeformat und die Bedienoberfläche selbst –, prüft am Portal mundo.schule, welche davon tatsächlich existieren, diskutiert, wann eine klassische API die bessere Wahl bleibt als ein MCP-Server, und schließt mit einer Checkliste zum Selbstprüfen."
 tags: ["KI", "MCP", "Agentic AI", "Web", "Barrierefreiheit", "Metadaten", "OER", "Infrastruktur"]
 translationKey: "three-doors-for-agents"
-heroImage: "/img/blog/drei-tueren-fuer-agenten/hero-drei-tueren-fuer-agenten.png"
-heroAlt: "Flache Vektor-Illustration in Marineblau, Eisblau und Weiß mit roten Akzentpunkten: Die Wand eines Gebäudes als geschichtete isometrische Platten, darin drei unterschiedliche Eingänge. Links ein gerahmtes Portal, in das ein dichtes Feld kleiner Bedien-Kärtchen über feine Linien mit roten Knotenpunkten einläuft. In der Mitte ein waagerechter Schlitz, durch den ein Stapel dünner transparenter Dokumentkarten gleitet. Rechts eine rahmenlose dunkle Öffnung, auf die von unten ein wirres, dicht verknotetes Liniengeflecht zuläuft. Am unteren Rand blasse Gebäudesilhouetten und ein Knotennetz."
+heroImage: "/img/blog/drei-tueren-fuer-agenten/papier-hell.webp"
+heroImageDark: "/img/blog/drei-tueren-fuer-agenten/papier-dunkel.webp"
+heroImageHover: "/img/blog/drei-tueren-fuer-agenten/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/drei-tueren-fuer-agenten/papier-dunkel-hover.webp"
+heroAlt: "Diorama aus gefaltetem Papier in Marineblau, Eisblau und Cremeweiß mit roten Akzentpunkten: Die Wand eines Gebäudes als geschichtete isometrische Platten, darin drei unterschiedliche Eingänge. Links ein gerahmtes Portal, in das ein dichtes Feld kleiner Bedien-Kärtchen über feine Linien mit roten Knotenpunkten einläuft. In der Mitte ein waagerechter Schlitz, durch den ein Stapel dünner transparenter Dokumentkarten gleitet. Rechts eine rahmenlose dunkle Öffnung, auf die von unten ein wirres, dicht verknotetes Liniengeflecht zuläuft. Am unteren Rand blasse Gebäudesilhouetten und ein Knotennetz."
 ---
 
 > These: Die Frage ist nicht, ob eine KI eine Website lesen kann. Die Frage ist, durch welche Tür ein Agent in eine Web-Anwendung kommt – und ob jemand diese Tür ausgesucht hat.

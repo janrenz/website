@@ -6,8 +6,11 @@ description: "Trashing AI doesn't help anyone. But if you use it, you should kno
 summary: "Every AI request consumes electricity, water, and compute time — how much depends heavily on model, provider, and usage. An overview of what the research shows, why agentic workflows are especially token-hungry, concrete ways to save tokens, why models and providers differ, and when local models running on your own renewable power are the better choice."
 tags: ["AI", "sustainability", "climate protection", "agentic AI", "infrastructure", "digital sovereignty"]
 translationKey: "what-a-prompt-really-costs"
-heroImage: "/img/blog/was-ein-prompt-kostet/hero-was-ein-prompt-kostet.png"
-heroAlt: "Abstract editorial illustration of a data center whose cooling towers exhale chat speech bubbles instead of steam; in the foreground a power line connects the data center to a small solar installation."
+heroImage: "/img/blog/was-ein-prompt-kostet/papier-hell.webp"
+heroImageDark: "/img/blog/was-ein-prompt-kostet/papier-dunkel.webp"
+heroImageHover: "/img/blog/was-ein-prompt-kostet/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/was-ein-prompt-kostet/papier-dunkel-hover.webp"
+heroAlt: "Folded-paper diorama of a data center whose cooling towers exhale chat speech bubbles instead of steam; in the foreground a power line connects the data center to a small solar installation."
 ---
 
 > Thesis: Trashing AI doesn't help anyone. But if you use it, you should know what a prompt actually costs — and act on it.

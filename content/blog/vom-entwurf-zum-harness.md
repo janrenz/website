@@ -6,8 +6,9 @@ description: "Agentische Entwicklung verschiebt die Rollen in Produktteams. Was 
 summary: "Wenn Agenten Code und Oberflächen erzeugen, wird Umsetzung billig und Urteilsvermögen knapp. Der Beitrag zeigt an Beispielen von Anthropic, NVIDIA, KERN UX und dem Studio Diorama, wie sich Entwicklung und UX verändern, was hinter dem Kürzel AX steckt und warum die gewonnene Zeit nur dann bei den Nutzenden ankommt, wenn ein Team sie bewusst schützt."
 tags: ["KI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamarbeit"]
 translationKey: "from-mockup-to-harness"
-heroImage: "/img/blog/vom-entwurf-zum-harness/hero-vom-entwurf-zum-harness.png"
-heroAlt: "Flache isometrische Illustration in Marineblau, Eisblau und Weiß mit roten Akzentpunkten: Links liegen einzelne Bildschirmentwürfe verstreut. In der Mitte laufen Bildschirme auf einer Bahn durch drei offene Tore mit roten Prüfpunkten. Rechts steht eine kleine Gruppe von Menschen, von der eine gepunktete rote Linie zurück zu den Toren führt."
+heroImage: "/img/blog/vom-entwurf-zum-harness/papier-hell.webp"
+heroImageDark: "/img/blog/vom-entwurf-zum-harness/papier-dunkel.webp"
+heroAlt: "Diorama aus gefaltetem Papier in Marineblau, Eisblau und Cremeweiß mit roten Akzentpunkten: Links liegen einzelne Bildschirmentwürfe verstreut. In der Mitte laufen Bildschirme auf einer Bahn durch drei offene Tore mit roten Prüfpunkten. Rechts steht eine kleine Gruppe von Menschen, von der eine gepunktete rote Linie zurück zu den Toren führt."
 ---
 
 > These: Agentische Entwicklung macht UX nicht überflüssig. Sie verschiebt die Arbeit: weg vom einzelnen Entwurf, hin zum Rahmen, in dem gute Entwürfe entstehen. Und im besten Fall zurück zu den Menschen, für die wir das alles bauen.

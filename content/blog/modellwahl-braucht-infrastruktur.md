@@ -6,8 +6,9 @@ description: "Warum die Modellwahl zu einer Infrastrukturaufgabe wird: Modelle e
 summary: "Die Auswahl eines KI-Modells entscheidet über Qualität, Kosten, Latenz und Ressourcenverbrauch. Statt Nutzerinnen und Nutzer mit einem ständig wachsenden Modellmenü allein zu lassen, braucht es eine schlanke, transparente Routing-Schicht: Sie ordnet Anfragen ein und wählt innerhalb klarer Regeln das kleinste passende Modell."
 tags: ["KI", "Infrastruktur", "Digitale Souveränität", "Governance"]
 translationKey: "model-selection-needs-infrastructure"
-heroImage: "/img/blog/modellwahl-braucht-infrastruktur/hero-modellschungel-routing.png"
-heroAlt: "Abstrakte Editorial-Illustration eines Modell-Dschungels aus unterschiedlichen KI-Komponenten; ein zentraler Routing-Knoten verbindet eine Anfrage mit passenden Bearbeitungswegen."
+heroImage: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell.webp"
+heroImageDark: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel.webp"
+heroAlt: "Papierdiorama eines Modell-Dschungels aus unterschiedlichen KI-Komponenten; ein zentraler Routing-Knoten verbindet eine Anfrage mit passenden Bearbeitungswegen."
 ---
 
 > These: Gute KI-Nutzung heißt nicht, immer das leistungsfähigste Modell aufzurufen. Gute KI-Nutzung heißt, für eine konkrete Aufgabe das kleinste Modell zu wählen, das sie zuverlässig lösen kann – ohne die Nutzerinnen und Nutzer mit dieser Entscheidung allein zu lassen.

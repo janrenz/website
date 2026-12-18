@@ -6,8 +6,9 @@ description: "Agentic development is shifting the roles in product teams. What h
 summary: "When agents produce code and interfaces, execution becomes cheap and judgement becomes scarce. Using examples from Anthropic, NVIDIA, KERN UX and the studio Diorama, this post looks at how development and UX are changing, what the abbreviation AX stands for, and why the time gained only reaches users if a team deliberately protects it."
 tags: ["AI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamwork"]
 translationKey: "from-mockup-to-harness"
-heroImage: "/img/blog/vom-entwurf-zum-harness/hero-vom-entwurf-zum-harness.png"
-heroAlt: "Flat isometric illustration in navy, ice blue and white with red accents: on the left, individual screen designs lie scattered. In the middle, screens travel along a track through three open gates with red checkpoints. On the right stands a small group of people, with a dotted red line leading from them back to the gates."
+heroImage: "/img/blog/vom-entwurf-zum-harness/papier-hell.webp"
+heroImageDark: "/img/blog/vom-entwurf-zum-harness/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accents: on the left, individual screen designs lie scattered. In the middle, screens travel along a track through three open gates with red checkpoints. On the right stands a small group of people, with a dotted red line leading from them back to the gates."
 ---
 
 > Thesis: Agentic development does not make UX redundant. It moves the work: away from the individual mockup, towards the frame in which good designs emerge. And, at its best, back to the people we are building all this for.

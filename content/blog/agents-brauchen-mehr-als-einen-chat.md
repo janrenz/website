@@ -7,8 +7,9 @@ summary: "Ein Chat ist ein guter Ort für Gespräche, aber ein schlechter Ort f�
 tags: ["KI", "Agentic AI", "Buzz", "Teamarbeit", "Open Source", "Tools"]
 lastmod: 2026-12-11
 translationKey: "agents-need-more-than-a-chat"
-heroImage: "/img/blog/agents-brauchen-mehr-als-einen-chat/hero-agents-brauchen-mehr-als-einen-chat.png"
-heroAlt: "Flache isometrische Illustration in Marineblau, Eisblau und Weiß mit roten Akzentpunkten: Auf einem großen gemeinsamen Tisch liegen ein Kanban-Board, eine Tabelle, ein Whiteboard mit Formen und Pfeilen und ein Browserfenster. Drei Menschen und zwei Roboter-Agents arbeiten gleichzeitig daran. Feine Linien verbinden alles mit einem leuchtenden Knoten in der Mitte; am Rand schwebt nur eine kleine Sprechblase."
+heroImage: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-hell.webp"
+heroImageDark: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-dunkel.webp"
+heroAlt: "Diorama aus gefaltetem Papier in Marineblau, Eisblau und Cremeweiß mit roten Akzentpunkten: Auf einem großen gemeinsamen Tisch liegen ein Kanban-Board, eine Tabelle, ein Whiteboard mit Formen und Pfeilen und ein Browserfenster. Drei Menschen und zwei Roboter-Agents arbeiten gleichzeitig daran. Feine Linien verbinden alles mit einem leuchtenden Knoten in der Mitte; am Rand schwebt nur eine kleine Sprechblase."
 ---
 
 > These: Ein Agent wird erst dann zum Teamkollegen, wenn er an denselben Dingen arbeitet wie die Menschen im Team. Nicht an Kopien davon. Nicht in einem eigenen Werkzeug. Sondern am selben Board, in derselben Tabelle, im selben Dokument.

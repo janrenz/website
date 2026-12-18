@@ -6,8 +6,9 @@ description: "Why model selection is becoming an infrastructure task: models evo
 summary: "Choosing an AI model determines quality, cost, latency, and resource use. Instead of leaving users alone with an ever-growing model menu, what's needed is a lean, transparent routing layer: it classifies requests and, within clear rules, picks the smallest model that fits."
 tags: ["AI", "infrastructure", "digital sovereignty", "governance"]
 translationKey: "model-selection-needs-infrastructure"
-heroImage: "/img/blog/modellwahl-braucht-infrastruktur/hero-modellschungel-routing.png"
-heroAlt: "Abstract editorial illustration of a model jungle made of different AI components; a central routing node connects a request to matching processing paths."
+heroImage: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell.webp"
+heroImageDark: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama of a model jungle made of different AI components; a central routing node connects a request to matching processing paths."
 ---
 
 > Thesis: Good AI use doesn't mean always calling the most capable model. Good AI use means picking, for a concrete task, the smallest model that can reliably solve it — without leaving users alone with that decision.

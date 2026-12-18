@@ -10,12 +10,7 @@
     <div class="jr-article-link-image flex-none pr-4 sm:pr-6">
       <a href="{{ $href }}"{{ with .Params.externalUrl }} target="_blank" rel="external"{{ end }} aria-label="{{ .Title }}">
         {{- if $heroImage }}
-          <img
-            class="jr-article-link-thumb"
-            src="{{ $heroImage | safeURL }}"
-            alt="{{ $heroAlt }}"
-            loading="lazy"
-          />
+          <span class="jr-article-link-thumb">{{ partial "jr/hero-img.html" (dict "page" . "loading" "lazy") }}</span>
         {{- else }}
           {{- with $feature }}
             <img

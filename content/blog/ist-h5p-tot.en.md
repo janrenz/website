@@ -5,8 +5,11 @@ description: "An article on why interactive learning content may increasingly ne
 summary: "H5P was important for bringing interactivity into learning platforms. The next step could be a decoupled architecture of semantic task formats, AI-supported authoring and porting skills, renderer libraries, and optional AI/tutor integration."
 tags: ["educational media", "interoperability", "H5P", "AI", "learning infrastructure"]
 translationKey: "is-h5p-dead"
-heroImage: "/img/blog/ist-h5p-tot/hero-white-blue-red.png"
-heroAlt: "Abstract editorial illustration of an opened digital learning package on a light background, unfolding into blue and red modular layers, cards, and connection lines for semantic tasks, components, and optional tutor integrations."
+heroImage: "/img/blog/ist-h5p-tot/papier-hell.webp"
+heroImageDark: "/img/blog/ist-h5p-tot/papier-dunkel.webp"
+heroImageHover: "/img/blog/ist-h5p-tot/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/ist-h5p-tot/papier-dunkel-hover.webp"
+heroAlt: "Folded-paper diorama of an opened digital learning package on a light background, unfolding into blue and red modular layers, cards, and connection lines for semantic tasks, components, and optional tutor integrations."
 ---
 
 > Thesis: H5P is not becoming obsolete because nobody needs interactive tasks anymore. On the contrary: interactive, adaptive, and AI-supported learning tasks are becoming more important. What is becoming obsolete is the idea that these tasks have to be produced as manually assembled tool packages.
