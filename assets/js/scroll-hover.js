@@ -1,9 +1,12 @@
 /* Geraete ohne Maus (Handy, Tablet): Der Hover-Zustand der Titelbilder
    wird beim Scrollen ausgeloest. Ein Bild "wacht auf", solange es durch das
-   mittlere Band des Bildschirms laeuft (Klasse .jr-in-view, im CSS wie
+   mittlere Band des Bildschirms laeuft
+   (nicht bei "Bewegung reduzieren") (Klasse .jr-in-view, im CSS wie
    :hover behandelt). Der Avatar zwinkert ab und zu, solange er sichtbar ist. */
 (function () {
   if (!window.matchMedia || !window.matchMedia("(hover: none)").matches) return;
+  /* Bewegung reduzieren: keine Scroll-Animation, kein Zwinkern. */
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   if (!("IntersectionObserver" in window)) return;
 
   var targets = document.querySelectorAll(".jr-card-link, .jr-article-hero, .jr-article-link");

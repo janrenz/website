@@ -97,6 +97,11 @@ ein anderes Motiv, sonst springt das Überblenden. Auf Geräten ohne Maus
 Scrollen aus, sobald ein Bild durch die Bildschirmmitte läuft; der Avatar
 zwinkert dort ab und zu.
 
+**Bewegung reduzieren** (`prefers-reduced-motion: reduce`) schaltet alles ab:
+kein Schweben, Neigen, Zoomen, Überblenden, kein Hover-Bild, kein
+Scroll-Auslöser, kein weiches Scrollen. Der Block steht am Ende von
+`custom.css`; neue Animationen dort mit abdecken.
+
 Erzeugt werden die Bilder mit dem Skill `gemini-image` (janrenz/skills),
 Modell `gemini-3.1-flash-image`. Bewährte Prompts:
 
