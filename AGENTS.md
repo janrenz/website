@@ -122,3 +122,7 @@ Der `heroAlt` beschreibt das Bild als Papierdiorama.
 Weiß mit Eisblau-Schimmer, dunkel Nacht-Navy (`#0b1224`) mit Signalrot als
 Akzent. Keine warmen Braun-/Orangetöne mehr (das frühere „Greek Noir“ ist
 ersetzt).
+
+**Avatar** (`static/img/avatar/papier-*.webp`, Startseite): derselbe Papier-Look,
+hell/dunkel, schwebt leicht und zwinkert beim Darüberfahren. `jan_avatar.jpg`
+(Kopfzeile, Autorbox) ist die helle Papier-Fassung.
