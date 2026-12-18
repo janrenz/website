@@ -7,6 +7,8 @@ tags: ["educational infrastructure", "public code", "interoperability", "AI", "g
 translationKey: "openness-needs-operating-system"
 heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell.webp"
 heroImageDark: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel.webp"
+heroImageHover: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama of open educational infrastructure as a federated operating system: diverse educational applications build on shared system services, standards, governance, and reusable public foundations."
 ---
 

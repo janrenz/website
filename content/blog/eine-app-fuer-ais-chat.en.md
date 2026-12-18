@@ -8,6 +8,8 @@ tags: ["AI", "AIS", "AIS.chat", "School", "Privacy", "Agentic AI", "Open Source"
 translationKey: "an-app-for-ais-chat"
 heroImage: "/img/blog/eine-app-fuer-ais-chat/papier-hell.webp"
 heroImageDark: "/img/blog/eine-app-fuer-ais-chat/papier-dunkel.webp"
+heroImageHover: "/img/blog/eine-app-fuer-ais-chat/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/eine-app-fuer-ais-chat/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accent dots: on the left an open laptop whose screen holds stacked document cards, a whiteboard with sticky notes and a mind map, and a small shield. In the middle a translucent filter pane that small data cards pass through; some first receive a blank tag as a placeholder, and red dots mark the checkpoints. On the right a large cloud of stacked server blocks, connected to the laptop only by a thin bundle of fine lines. Along the bottom, faint school buildings and a node network."
 ---
 

@@ -7,6 +7,8 @@ tags: ["Bildungsinfrastruktur", "Public Code", "Interoperabilität", "KI", "Gove
 translationKey: "openness-needs-operating-system"
 heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell.webp"
 heroImageDark: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel.webp"
+heroImageHover: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel-hover.webp"
 heroAlt: "Papierdiorama einer offenen Bildungsinfrastruktur als föderales Betriebssystem: vielfältige Bildungsanwendungen setzen auf gemeinsame Systemdienste, Standards, Governance und nachnutzbare öffentliche Grundlagen."
 ---
 

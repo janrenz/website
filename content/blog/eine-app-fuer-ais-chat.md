@@ -8,6 +8,8 @@ tags: ["KI", "AIS", "AIS.chat", "Schule", "Datenschutz", "Agentic AI", "Open Sou
 translationKey: "an-app-for-ais-chat"
 heroImage: "/img/blog/eine-app-fuer-ais-chat/papier-hell.webp"
 heroImageDark: "/img/blog/eine-app-fuer-ais-chat/papier-dunkel.webp"
+heroImageHover: "/img/blog/eine-app-fuer-ais-chat/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/eine-app-fuer-ais-chat/papier-dunkel-hover.webp"
 heroAlt: "Diorama aus gefaltetem Papier in Marineblau, Eisblau und Cremeweiß mit roten Akzentpunkten: Links ein aufgeklappter Laptop, auf dessen Bildschirm gestapelte Dokumentkarten, ein Whiteboard mit Haftnotizen und einer Mindmap sowie ein kleines Schild liegen. In der Mitte eine durchsichtige Filterscheibe, durch die kleine Datenkarten wandern; einige bekommen vorher ein leeres Etikett als Platzhalter, rote Punkte markieren die Prüfstellen. Rechts eine große Wolke aus gestapelten Serverblöcken, mit dem Laptop nur über ein dünnes Bündel feiner Linien verbunden. Am unteren Rand blasse Schulgebäude und ein Knotennetz."
 ---
 

@@ -8,6 +8,8 @@ tags: ["KI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamarbeit"]
 translationKey: "from-mockup-to-harness"
 heroImage: "/img/blog/vom-entwurf-zum-harness/papier-hell.webp"
 heroImageDark: "/img/blog/vom-entwurf-zum-harness/papier-dunkel.webp"
+heroImageHover: "/img/blog/vom-entwurf-zum-harness/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/vom-entwurf-zum-harness/papier-dunkel-hover.webp"
 heroAlt: "Diorama aus gefaltetem Papier in Marineblau, Eisblau und Cremeweiß mit roten Akzentpunkten: Links liegen einzelne Bildschirmentwürfe verstreut. In der Mitte laufen Bildschirme auf einer Bahn durch drei offene Tore mit roten Prüfpunkten. Rechts steht eine kleine Gruppe von Menschen, von der eine gepunktete rote Linie zurück zu den Toren führt."
 ---
 

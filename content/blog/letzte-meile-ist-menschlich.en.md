@@ -7,6 +7,8 @@ tags: ["educational infrastructure", "AI", "AiS.Chat", "onboarding", "community"
 translationKey: "last-mile-is-human"
 heroImage: "/img/blog/letzte-meile-menschlich/papier-hell.webp"
 heroImageDark: "/img/blog/letzte-meile-menschlich/papier-dunkel.webp"
+heroImageHover: "/img/blog/letzte-meile-menschlich/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/letzte-meile-menschlich/papier-dunkel-hover.webp"
 heroAlt: "A glowing line runs from a document icon across a mountain silhouette to a small group of people in front of a window, pulling together on the same line."
 ---
 

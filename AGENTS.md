@@ -77,15 +77,16 @@ Studiolicht mit sanften Papierschatten, matte Papierstruktur, viel Weißraum,
 **kein Text** im Bild. Farbwelt: Navy `#0b1f3a`, Signalrot `#d72638` als
 Akzent, Eisblau und warmes Cremeweiß.
 
-Jeder Beitrag hat zwei Varianten, optional zwei Hover-Zustände, als WebP
+Jeder Beitrag hat **vier Bilder: hell, dunkel und je einen Hover-Zustand**
+(Jans Vorgabe: neue Bilder immer mit Mouseover), als WebP
 (1600 px, `cwebp -q 80`) neben den übrigen Bildern des Beitrags:
 
 | Datei | Frontmatter |
 |---|---|
 | `papier-hell.webp` | `heroImage` |
 | `papier-dunkel.webp` | `heroImageDark` |
-| `papier-hell-hover.webp` (optional) | `heroImageHover` |
-| `papier-dunkel-hover.webp` (optional) | `heroImageDarkHover` |
+| `papier-hell-hover.webp` | `heroImageHover` |
+| `papier-dunkel-hover.webp` | `heroImageDarkHover` |
 
 `layouts/partials/jr/hero-img.html` blendet die Dunkel-Variante im dunklen
 Modus und den Hover-Zustand beim Darüberfahren ein. Hover-Zustände nur, wo
@@ -116,3 +117,8 @@ Modell `gemini-3.1-flash-image`. Bewährte Prompts:
 
 Ergebnis immer ansehen: Text im Bild (z. B. Farbcodes) → neu erzeugen.
 Der `heroAlt` beschreibt das Bild als Papierdiorama.
+
+**Seitenfarben passend dazu** (`assets/css/custom.css`): hell ein kühles
+Weiß mit Eisblau-Schimmer, dunkel Nacht-Navy (`#0b1224`) mit Signalrot als
+Akzent. Keine warmen Braun-/Orangetöne mehr (das frühere „Greek Noir“ ist
+ersetzt).

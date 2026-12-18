@@ -4,7 +4,7 @@
 :root {
   --jr-ink: #0b1f3a;
   --jr-red: #d72638;
-  --jr-paper: #fbfaf7;
+  --jr-paper: #f4f7fb;
   --jr-line: rgba(11, 31, 58, 0.14);
 }
 
@@ -15,7 +15,7 @@ html {
 body {
   background-color: #ffffff;
   background-image:
-    radial-gradient(circle at top left, rgba(215, 38, 56, 0.04), transparent 28rem),
+    radial-gradient(circle at top left, rgba(96, 140, 196, 0.10), transparent 28rem),
     linear-gradient(180deg, var(--jr-paper), #ffffff 18rem);
   background-repeat: no-repeat;
   background-size: 42rem 42rem, 100% 18rem;
@@ -580,75 +580,71 @@ article + article {
   color: var(--jr-chart-muted);
 }
 
-/* -- Dark Mode: Greek Noir ---------------------------------------------
-   Congos "ocean"-Schema ist in beiden Modi blau. Im Dark Mode ersetzen wir
-   Rampen und Flaechen durch die Farben des Omarchy-Themes Greek Noir:
-   naheres Schwarz statt Marineblau, Orange statt Blau als Akzent.
-   Alles unter html.dark gescopet - der Light Mode bleibt unveraendert. */
+/* -- Dark Mode: Nacht-Navy ------------------------------------------------
+   Passend zu den Titelbildern im Papier-Look (dunkle Varianten): tiefes
+   Navy als Flaeche, Eisblau fuer Linien, Signalrot als Akzent. Ersetzt das
+   fruehere "Greek Noir" (warmes Fast-Schwarz mit Orange), das neben den
+   Navy-Bildern braeunlich wirkte. Alles unter html.dark gescopet. */
 html.dark {
-  /* Neutral: warm-neutrale Graustufen statt blaustichigem Slate */
-  --color-neutral-50: 250, 250, 249;
-  --color-neutral-100: 244, 244, 242;
-  --color-neutral-200: 231, 231, 228;
-  --color-neutral-300: 204, 208, 207;
-  --color-neutral-400: 168, 168, 163;
-  --color-neutral-500: 122, 122, 118;
-  --color-neutral-600: 82, 82, 82;
-  --color-neutral-700: 38, 38, 37;
-  --color-neutral-800: 23, 23, 23;
-  --color-neutral-900: 23, 23, 23;
+  /* Neutral: Navy-getoente Graustufen */
+  --color-neutral-50: 246, 248, 252;
+  --color-neutral-100: 234, 239, 247;
+  --color-neutral-200: 212, 221, 235;
+  --color-neutral-300: 178, 191, 212;
+  --color-neutral-400: 140, 156, 183;
+  --color-neutral-500: 102, 118, 148;
+  --color-neutral-600: 64, 79, 108;
+  --color-neutral-700: 27, 38, 64;
+  --color-neutral-800: 11, 18, 36;
+  --color-neutral-900: 11, 18, 36;
 
-  /* Primary: Orange um #F25623 */
-  --color-primary-50: 254, 241, 235;
-  --color-primary-100: 253, 226, 214;
-  --color-primary-200: 251, 194, 170;
-  --color-primary-300: 248, 158, 124;
-  --color-primary-400: 245, 122, 82;
-  --color-primary-500: 242, 86, 35;
-  --color-primary-600: 214, 70, 24;
-  --color-primary-700: 176, 55, 18;
-  --color-primary-800: 138, 44, 15;
-  --color-primary-900: 105, 34, 12;
+  /* Primary: Signalrot um #d72638, im Dunkeln etwas heller fuer Kontrast */
+  --color-primary-50: 253, 236, 238;
+  --color-primary-100: 251, 214, 218;
+  --color-primary-200: 247, 173, 181;
+  --color-primary-300: 241, 126, 139;
+  --color-primary-400: 234, 84, 101;
+  --color-primary-500: 215, 38, 56;
+  --color-primary-600: 186, 28, 45;
+  --color-primary-700: 153, 22, 37;
+  --color-primary-800: 120, 18, 29;
+  --color-primary-900: 92, 14, 23;
 
-  /* Secondary: Salbeigruen aus Greek Noir statt Cyan */
-  --color-secondary-50: 242, 246, 240;
-  --color-secondary-100: 229, 236, 226;
-  --color-secondary-200: 205, 219, 199;
-  --color-secondary-300: 176, 197, 167;
-  --color-secondary-400: 152, 179, 141;
-  --color-secondary-500: 136, 165, 125;
-  --color-secondary-600: 112, 139, 102;
-  --color-secondary-700: 90, 112, 82;
-  --color-secondary-800: 70, 87, 64;
-  --color-secondary-900: 54, 67, 50;
+  /* Secondary: Eisblau */
+  --color-secondary-50: 240, 245, 252;
+  --color-secondary-100: 225, 235, 248;
+  --color-secondary-200: 196, 215, 238;
+  --color-secondary-300: 160, 190, 225;
+  --color-secondary-400: 126, 165, 212;
+  --color-secondary-500: 96, 140, 196;
+  --color-secondary-600: 74, 114, 168;
+  --color-secondary-700: 56, 89, 134;
+  --color-secondary-800: 41, 66, 101;
+  --color-secondary-900: 29, 48, 74;
 }
 
 :is(html.dark body, body.dark) {
-  --jr-red: #f25623;
-  --jr-line: rgba(255, 255, 255, 0.14);
-  /* Nur ein sehr zurueckhaltender Schimmer oben links. Kein zweiter Verlauf:
-     die Grundfarbe stellt Tailwind ueber dark:bg-neutral-800, ein eigenes Band
-     darueber erzeugt sonst eine sichtbare Kante quer durch die Seite. */
-  background-image: radial-gradient(circle at top left, rgba(242, 86, 35, 0.07), transparent 32rem);
+  --jr-red: #ea5465;
+  --jr-line: rgba(178, 191, 212, 0.16);
+  /* Nur ein sehr zurueckhaltender eisblauer Schimmer oben links. Die
+     Grundfarbe stellt Tailwind ueber dark:bg-neutral-800. */
+  background-image: radial-gradient(circle at top left, rgba(96, 140, 196, 0.10), transparent 32rem);
   background-repeat: no-repeat;
   background-size: 46rem 46rem;
   background-position: top left;
 }
 
-/* Diagramme: Akzent und Flaechen im Dark Mode auf Greek Noir umstellen.
-   Werte gegen den Palette-Validator geprueft (Flaeche #1f1f1e):
-   Akzent/Grau CVD dE 11.7, normal 19.9, Kontrast beide >= 3:1;
-   Ordinalrampe #A34018 -> #F25623 besteht alle Checks. */
+/* Diagramme im Dark Mode: Navy-Flaechen, Signalrot als Akzent. */
 :is(html.dark .jr-chart, .jr-chart.dark) {
-  --jr-chart-surface: #1f1f1e;
-  --jr-chart-ink: #e8e8e4;
-  --jr-chart-ink-2: #b4b4ae;
-  --jr-chart-muted: #898781;
-  --jr-chart-rule: #383835;
-  --jr-chart-axis: #4a4a46;
-  --jr-chart-accent: #f25623;
-  --jr-chart-accent-soft: #a34018;
-  --jr-chart-neutral: #898781;
+  --jr-chart-surface: #111a30;
+  --jr-chart-ink: #eaeff7;
+  --jr-chart-ink-2: #b2bfd4;
+  --jr-chart-muted: #8c9cb7;
+  --jr-chart-rule: #26324d;
+  --jr-chart-axis: #3a4866;
+  --jr-chart-accent: #ea5465;
+  --jr-chart-accent-soft: #992535;
+  --jr-chart-neutral: #8c9cb7;
 }
 
 /* -- Erscheinungsbild-Schalter (Auto / Hell / Dunkel) -------------------- */
@@ -760,10 +756,10 @@ html.dark {
 :is(.dark .ks-demo) {
   --ks-ink: rgba(255, 255, 255, 0.92);
   --ks-muted: rgba(255, 255, 255, 0.62);
-  --ks-bg: #1f1f1e;
+  --ks-bg: #111a30;
   --ks-soft: rgba(255, 255, 255, 0.05);
   --ks-line: rgba(255, 255, 255, 0.14);
-  --ks-accent: #f25623;
+  --ks-accent: #ea5465;
   --ks-ok: #5fd39a;
   box-shadow: none;
 }
@@ -896,8 +892,8 @@ html.dark {
   --eco-line: rgba(11, 31, 58, 0.28); --eco-accent: #d72638; --eco-accent-soft: rgba(215, 38, 56, 0.07);
 }
 :is(.dark .jr-eco) {
-  --eco-ink: rgba(255, 255, 255, 0.92); --eco-muted: rgba(255, 255, 255, 0.6); --eco-bg: #1f1f1e; --eco-soft: #262625;
-  --eco-line: rgba(255, 255, 255, 0.3); --eco-accent: #f25623; --eco-accent-soft: rgba(242, 86, 35, 0.1);
+  --eco-ink: rgba(255, 255, 255, 0.92); --eco-muted: rgba(255, 255, 255, 0.6); --eco-bg: #111a30; --eco-soft: #17223c;
+  --eco-line: rgba(255, 255, 255, 0.3); --eco-accent: #ea5465; --eco-accent-soft: rgba(234, 84, 101, 0.12);
 }
 .jr-eco .b { fill: var(--eco-bg); stroke: var(--eco-line); stroke-width: 1.2; }
 .jr-eco .s { fill: var(--eco-soft); stroke: var(--eco-line); stroke-width: 1.2; }

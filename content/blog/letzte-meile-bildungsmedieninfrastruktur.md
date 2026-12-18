@@ -7,6 +7,8 @@ tags: ["Bildungsinfrastruktur", "Bildungsmedien", "Apps", "PWA", "Digitale Tafel
 translationKey: "last-mile-educational-media-infrastructure"
 heroImage: "/img/blog/letzte-meile-bildungsmedien/papier-hell.webp"
 heroImageDark: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel.webp"
+heroImageHover: "/img/blog/letzte-meile-bildungsmedien/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel-hover.webp"
 heroAlt: "Papierdiorama zur technischen letzten Meile digitaler Bildungsmedien: Plattformdienste verbinden sich über eine rote Übergangsachse mit persönlichen Geräten, Datei-Karten, Stift- und Touch-Interaktion sowie einer digitalen Tafel im Klassenraum."
 ---
 
