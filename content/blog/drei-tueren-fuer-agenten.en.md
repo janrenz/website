@@ -6,8 +6,11 @@ description: "When a teacher delegates a search to an AI assistant, the portal i
 summary: "Automated requests now make up the majority of HTML traffic, and a growing share of them happens while a person is waiting for an answer. The piece distinguishes three routes such agents can take — a tool interface via MCP, a machine-readable output format, and the user interface itself — checks which of them the mundo.schule portal actually offers, discusses when a conventional API remains the better choice than an MCP server, and closes with a checklist to run yourself."
 tags: ["AI", "MCP", "agentic AI", "web", "accessibility", "metadata", "OER", "infrastructure"]
 translationKey: "three-doors-for-agents"
-heroImage: "/img/blog/drei-tueren-fuer-agenten/hero-drei-tueren-fuer-agenten.png"
-heroAlt: "Flat vector illustration in navy, ice blue and white with red accent dots: the wall of a building rendered as layered isometric slabs, holding three different entrances. On the left a framed portal, fed by a dense field of small UI cards along fine lines with red nodes. In the middle a horizontal slot with a stack of thin translucent document cards sliding through. On the right a frameless dark opening approached from below by a tangled, densely knotted mesh of lines. Pale building silhouettes and a node network along the lower edge."
+heroImage: "/img/blog/drei-tueren-fuer-agenten/papier-hell.webp"
+heroImageDark: "/img/blog/drei-tueren-fuer-agenten/papier-dunkel.webp"
+heroImageHover: "/img/blog/drei-tueren-fuer-agenten/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/drei-tueren-fuer-agenten/papier-dunkel-hover.webp"
+heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accent dots: the wall of a building rendered as layered isometric slabs, holding three different entrances. On the left a framed portal, fed by a dense field of small UI cards along fine lines with red nodes. In the middle a horizontal slot with a stack of thin translucent document cards sliding through. On the right a frameless dark opening approached from below by a tangled, densely knotted mesh of lines. Pale building silhouettes and a node network along the lower edge."
 ---
 
 > Thesis: The question isn't whether an AI can read a website. The question is which door an agent comes into a web application through — and whether anyone picked that door.

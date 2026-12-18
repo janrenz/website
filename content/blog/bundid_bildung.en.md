@@ -5,8 +5,9 @@ description: "A look at bund.id from an educational-infrastructure perspective"
 summary: "An assessment of bund.id for the education sector, and several resulting fields of action."
 tags: ["infrastructure", "bundid"]
 translationKey: "bundid-and-education"
-heroImage: "/img/blog/bundid-bildung/hero-bundid-bildung-civic-identity.png"
-heroAlt: "Abstract infographic on bund.id and education: a digital identity and wallet infrastructure connecting public administration services with educational institutions, data protection, credentials, and interoperable interfaces."
+heroImage: "/img/blog/bundid-bildung/papier-hell.webp"
+heroImageDark: "/img/blog/bundid-bildung/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama on bund.id and education: a digital identity and wallet infrastructure connecting public administration services with educational institutions, data protection, credentials, and interoperable interfaces."
 ---
 
 With the reform (i.e. the new version) of the Online Access Act (OZG), [bund.id](https://id.bund.de) is being introduced as the mandatory online access account, including a mailbox function. That's how it's put in the German Federal Ministry of the Interior's "Eckpunkte für eine moderne und zukunftsgerichtete Verwaltung" ("Key Points for a Modern and Future-Oriented Administration") [(eckpunkte-ozg.pdf)](https://www.bmi.bund.de/SharedDocs/gesetzgebungsverfahren/DE/Downloads/kabinettsfassung/eckpunkte-ozg.pdf):

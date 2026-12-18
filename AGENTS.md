@@ -68,3 +68,51 @@ Für den Ankündigungstext werden aus dem Frontmatter des Beitrags verwendet:
 4. Nach Freigabe: Texte unverändert übernehmen bzw. auf Wunsch anpassen. Der
    Agent veröffentlicht nicht selbstständig, sondern übergibt die fertigen
    Texte zur manuellen Veröffentlichung.
+
+## Bildstil: 3D-Papier (seit Dezember 2026)
+
+Alle Titelbilder der Blogbeiträge sind **Dioramen aus gefaltetem Papier**
+(Origami/Papercraft): klare Falzkanten, geschichtete Papierebenen, weiches
+Studiolicht mit sanften Papierschatten, matte Papierstruktur, viel Weißraum,
+**kein Text** im Bild. Farbwelt: Navy `#0b1f3a`, Signalrot `#d72638` als
+Akzent, Eisblau und warmes Cremeweiß.
+
+Jeder Beitrag hat zwei Varianten, optional zwei Hover-Zustände, als WebP
+(1600 px, `cwebp -q 80`) neben den übrigen Bildern des Beitrags:
+
+| Datei | Frontmatter |
+|---|---|
+| `papier-hell.webp` | `heroImage` |
+| `papier-dunkel.webp` | `heroImageDark` |
+| `papier-hell-hover.webp` (optional) | `heroImageHover` |
+| `papier-dunkel-hover.webp` (optional) | `heroImageDarkHover` |
+
+`layouts/partials/jr/hero-img.html` blendet die Dunkel-Variante im dunklen
+Modus und den Hover-Zustand beim Darüberfahren ein. Hover-Zustände nur, wo
+das Motiv eine kleine Handlung hergibt (Tür leuchtet auf, Schublade öffnet
+sich); sonst reicht die leichte 3D-Neigung, die alle Karten haben.
+
+Erzeugt werden die Bilder mit dem Skill `gemini-image` (janrenz/skills),
+Modell `gemini-3.1-flash-image`. Bewährte Prompts:
+
+- **Hell** (neues Motiv beschreiben oder ein Bild als `--ref` umsetzen):
+  „Handcrafted 3D folded-paper diorama (origami / papercraft): every object
+  built from crisp folded and cut paper with visible creases, layered paper
+  planes, soft studio lighting and gentle realistic paper shadows, shallow
+  depth of field, tactile matte paper texture. Color world: deep navy blue
+  (#0b1f3a), signal red (#d72638) accents, light ice blue and warm off-white
+  paper. Clean, calm, editorial, lots of negative space, absolutely no text,
+  no labels, no letters, no logos. 16:9. Background: light warm off-white
+  paper.“ plus eine konkrete Bildidee zur These des Beitrags.
+- **Dunkel** (`--ref` = helles Bild): „Same folded-paper diorama, identical
+  composition, objects and camera angle, but as a night/dark-mode version:
+  the background and base paper become deep midnight navy (#0b1020 to
+  #0b1f3a), objects keep their paper colors slightly dimmed, light ice-blue
+  paper edges catch a soft cool rim light, signal red accents glow subtly
+  like small lamps. No text. 16:9.“
+- **Hover** (`--ref` = jeweilige Variante): „Edit this folded-paper diorama:
+  keep EVERYTHING identical (composition, camera, every object position,
+  colors, lighting, background) and change only this one detail: …“
+
+Ergebnis immer ansehen: Text im Bild (z. B. Farbcodes) → neu erzeugen.
+Der `heroAlt` beschreibt das Bild als Papierdiorama.

@@ -5,8 +5,9 @@ description: "A personal essay on open educational infrastructures, Public Money
 summary: "Open educational infrastructure does not emerge from the absence of rules, but from stable interfaces, transparent governance, public code, and reusable system services."
 tags: ["educational infrastructure", "public code", "interoperability", "AI", "governance"]
 translationKey: "openness-needs-operating-system"
-heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/hero-civic-os-map.png"
-heroAlt: "Abstract infographic of open educational infrastructure as a federated operating system: diverse educational applications build on shared system services, standards, governance, and reusable public foundations."
+heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell.webp"
+heroImageDark: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama of open educational infrastructure as a federated operating system: diverse educational applications build on shared system services, standards, governance, and reusable public foundations."
 ---
 
 *A personal reflection on what open educational infrastructures could look like — and why “open” does not mean that everyone has to do everything on their own.*

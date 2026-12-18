@@ -5,8 +5,9 @@ description: "Why the technical last mile of digital educational media needs mor
 summary: "Educational media infrastructure is not decided only at the level of interfaces and platforms, but where teachers and learners actually work: on personal devices, on digital boards, and across the connected classroom."
 tags: ["educational infrastructure", "educational media", "apps", "PWA", "digital boards"]
 translationKey: "last-mile-educational-media-infrastructure"
-heroImage: "/img/blog/letzte-meile-bildungsmedien/hero-last-mile-classroom.png"
-heroAlt: "Abstract infographic about the technical last mile of digital educational media: platform services connect via a red transition axis with personal devices, file cards, pen and touch interaction, and a digital board in the classroom."
+heroImage: "/img/blog/letzte-meile-bildungsmedien/papier-hell.webp"
+heroImageDark: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel.webp"
+heroAlt: "Folded-paper diorama about the technical last mile of digital educational media: platform services connect via a red transition axis with personal devices, file cards, pen and touch interaction, and a digital board in the classroom."
 ---
 
 *A first contribution on the last mile of educational media infrastructure — focusing on devices, operating systems, native apps, digital boards, and the connected classroom.*

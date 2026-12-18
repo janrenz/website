@@ -19,7 +19,7 @@
       </div>
       {{ if $heroImage }}
         <figure class="jr-article-hero print:hidden">
-          <img src="{{ $heroImage | safeURL }}" alt="{{ $heroAlt }}" loading="eager" />
+          {{ partial "jr/hero-img.html" (dict "page" . "loading" "eager") }}
         </figure>
       {{ else }}
         {{ with $feature }}

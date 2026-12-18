@@ -6,7 +6,8 @@ description: "Why operations remains the underrated foundation of digital sovere
 summary: "Cloud changes who runs operations – not whether operations is needed at all. A piece on provider responsibility, BSI Grundschutz and C5, fast security rollouts in the AI age, the PCI project, and why good cloud must never cost more than an equivalent on-prem solution."
 tags: ["cloud", "IT security", "digital sovereignty", "infrastructure", "operations"]
 translationKey: "operations-in-the-cloud-era"
-heroImage: "/img/blog/betrieb-im-cloud-zeitalter/hero-betrieb-fundament.png"
+heroImage: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell.webp"
+heroImageDark: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel.webp"
 heroAlt: "A cloud, connected via a red trunk to four blocks: security (a shield with a checkmark), connectivity (a node graph), monitoring (a pulse line), and recovery (a circular arrow with a cloud)."
 ---
 

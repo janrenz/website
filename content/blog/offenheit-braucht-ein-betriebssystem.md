@@ -5,8 +5,9 @@ description: "Ein persönlicher Beitrag über offene Bildungsinfrastrukturen, Pu
 summary: "Offene Bildungsinfrastruktur entsteht nicht durch Regellosigkeit, sondern durch stabile Schnittstellen, transparente Governance, Public Code und nachnutzbare Systemdienste."
 tags: ["Bildungsinfrastruktur", "Public Code", "Interoperabilität", "KI", "Governance"]
 translationKey: "openness-needs-operating-system"
-heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/hero-civic-os-map.png"
-heroAlt: "Abstrakte Infografik einer offenen Bildungsinfrastruktur als föderales Betriebssystem: vielfältige Bildungsanwendungen setzen auf gemeinsame Systemdienste, Standards, Governance und nachnutzbare öffentliche Grundlagen."
+heroImage: "/img/blog/offenheit-bildungsinfrastrukturen/papier-hell.webp"
+heroImageDark: "/img/blog/offenheit-bildungsinfrastrukturen/papier-dunkel.webp"
+heroAlt: "Papierdiorama einer offenen Bildungsinfrastruktur als föderales Betriebssystem: vielfältige Bildungsanwendungen setzen auf gemeinsame Systemdienste, Standards, Governance und nachnutzbare öffentliche Grundlagen."
 ---
 
 *Ein persönlicher Beitrag zur Frage, wie offene Bildungsinfrastrukturen aussehen können — und warum „offen“ nicht heißt, dass alle alles allein machen müssen.*

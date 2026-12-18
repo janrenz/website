@@ -1,0 +1,20 @@
+{{/* Titelbild eines Beitrags mit Dunkel-Variante und optionalem Hover-Zustand.
+     Frontmatter: heroImage (hell), heroImageDark, heroImageHover,
+     heroImageDarkHover. Fehlt eine Variante, bleibt das helle Bild stehen.
+     Aufruf: partial "jr/hero-img.html" (dict "page" $p "loading" "lazy") */}}
+{{- $p := .page -}}
+{{- $loading := .loading | default "lazy" -}}
+{{- $alt := $p.Params.heroAlt | default $p.Title -}}
+{{- $hover := $p.Params.heroImageHover -}}
+<span class="jr-hero-img{{ if $hover }} jr-hero-img--hover{{ end }}">
+  <img class="jr-hero-light" src="{{ $p.Params.heroImage | safeURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async" />
+  {{- with $p.Params.heroImageDark }}
+    <img class="jr-hero-dark" src="{{ . | safeURL }}" alt="{{ $alt }}" loading="{{ $loading }}" decoding="async" />
+  {{- end }}
+  {{- with $hover }}
+    <img class="jr-hero-light jr-hero-hover" src="{{ . | safeURL }}" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+  {{- end }}
+  {{- with $p.Params.heroImageDarkHover }}
+    <img class="jr-hero-dark jr-hero-hover" src="{{ . | safeURL }}" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+  {{- end }}
+</span>
