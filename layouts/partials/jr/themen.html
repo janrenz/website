@@ -1,0 +1,23 @@
+{{/* Gibt die Themen-IDs eines Beitrags zurueck (siehe data/themen.yaml).
+     Frontmatter "themen" gewinnt; sonst passen Themen ueber die Tags,
+     und nur wenn keiner passt, ueber die allgemeinen fallback-Tags. */}}
+{{- $ids := slice -}}
+{{- with .Params.themen -}}
+  {{- $ids = . -}}
+{{- else -}}
+  {{- $tags := slice -}}
+  {{- range .Params.tags -}}{{- $tags = $tags | append (lower .) -}}{{- end -}}
+  {{- range site.Data.themen -}}
+    {{- if gt (len (intersect $tags .tags)) 0 -}}
+      {{- $ids = $ids | append .id -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $ids -}}
+    {{- range site.Data.themen -}}
+      {{- if gt (len (intersect $tags (.fallback | default slice))) 0 -}}
+        {{- $ids = $ids | append .id -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $ids -}}
