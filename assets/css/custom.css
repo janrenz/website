@@ -1415,6 +1415,69 @@ span.jr-article-link-thumb {
 }
 
 /* ---------------------------------------------------------------------------
+   Einspaltig (Handy): Karten ohne Rahmen und Innenabstand. Das Bild bleibt
+   eine abgerundete Flaeche, der Text laeuft auf voller Spaltenbreite und in
+   normaler Lesegroesse; eine feine Linie trennt die Beitraege.
+   --------------------------------------------------------------------------- */
+@media (max-width: 640px) {
+  .jr-card-link,
+  .jr-card-link:hover,
+  .jr-card-link:focus-visible {
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+    transform: none;
+  }
+
+  .jr-card-media {
+    border-radius: 1rem;
+    border: 1px solid var(--jr-line);
+  }
+
+  .jr-card-body {
+    padding: 0.9rem 0 0;
+  }
+
+  .jr-card-title {
+    font-size: 1.3rem;
+  }
+
+  .jr-card-summary {
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+
+  .jr-card-meta {
+    font-size: 0.9rem;
+  }
+
+  .jr-grid {
+    gap: 0;
+  }
+
+  .jr-home .jr-grid > article.jr-card {
+    padding: 1.6rem 0;
+    border-bottom: 1px solid var(--jr-line);
+  }
+
+  .jr-home .jr-grid > article.jr-card:first-child {
+    padding-top: 0.4rem;
+  }
+
+  .jr-featured {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.6rem;
+    border-bottom: 1px solid var(--jr-line);
+  }
+
+  .jr-card--featured .jr-card-body {
+    padding: 1rem 0 0;
+  }
+}
+
+/* ---------------------------------------------------------------------------
    Weniger Bewegung: Wer im System oder Browser "Bewegung reduzieren"
    eingestellt hat, sieht keine Animation. Kein Schweben, Neigen, Zoomen
    oder Ueberblenden, kein Wechsel in den Hover-Zustand, kein weiches
