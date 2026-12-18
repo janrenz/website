@@ -63,7 +63,7 @@ Agents connect to KI-CollabHub via MCP.
   <p>The <a href="https://modelcontextprotocol.io/">Model Context Protocol</a> is an open standard through which AI programs use the tools of other services. A service describes once what it offers – such as “read text”, “replace section” or “set cells”. Any program that speaks MCP can then call these tools. More on this in <a href="/en/blog/drei-tueren-fuer-agenten/">“Three Doors for Agents”</a>.</p>
 </aside>
 
-For me this is the decisive point. KI-CollabHub has no favourite agent of its own. Claude and Claude Code connect just like ChatGPT, Nod by n8n, agents in Buzz or a script I write myself. Which model runs behind them does not matter.
+For me this is the decisive point. KI-CollabHub has no favourite agent of its own. Any client that speaks MCP can join: Claude and Claude Code, Cursor, Nod by n8n, agents in Buzz or a script I write myself. Which model runs behind them does not matter.
 
 This is what it looks like when two different agents work in the same text at the same time:
 
