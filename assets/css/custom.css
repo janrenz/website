@@ -964,19 +964,19 @@ html.dark {
   opacity: 1;
 }
 
-.jr-intro:hover .jr-avatar {
+.jr-intro:is(:hover, .jr-in-view) .jr-avatar {
   transform: perspective(500px) rotateY(-12deg) rotateZ(-3deg) scale(1.06);
 }
 
-.jr-intro:hover .jr-avatar img.jr-avatar-light.jr-avatar-hover {
+.jr-intro:is(:hover, .jr-in-view) .jr-avatar img.jr-avatar-light.jr-avatar-hover {
   opacity: 1;
 }
 
-:is(html.dark, .dark) .jr-intro:hover .jr-avatar img.jr-avatar-light.jr-avatar-hover {
+:is(html.dark, .dark) .jr-intro:is(:hover, .jr-in-view) .jr-avatar img.jr-avatar-light.jr-avatar-hover {
   opacity: 0;
 }
 
-:is(html.dark, .dark) .jr-intro:hover .jr-avatar img.jr-avatar-dark.jr-avatar-hover {
+:is(html.dark, .dark) .jr-intro:is(:hover, .jr-in-view) .jr-avatar img.jr-avatar-dark.jr-avatar-hover {
   opacity: 1;
 }
 
@@ -1088,7 +1088,7 @@ html.dark {
   transition: transform 400ms ease;
 }
 
-.jr-card-link:hover .jr-card-media .jr-hero-img {
+.jr-card-link:is(:hover, .jr-in-view) .jr-card-media .jr-hero-img {
   transform: perspective(900px) rotateX(2.5deg) rotateY(-3deg) scale(1.05);
 }
 
@@ -1344,7 +1344,7 @@ html.dark {
   }
 
   .jr-card-link:hover,
-  .jr-card-link:hover .jr-card-media .jr-hero-img {
+  .jr-card-link:is(:hover, .jr-in-view) .jr-card-media .jr-hero-img {
     transform: none;
   }
 
@@ -1356,7 +1356,7 @@ html.dark {
     animation: none;
   }
 
-  .jr-intro:hover .jr-avatar {
+  .jr-intro:is(:hover, .jr-in-view) .jr-avatar {
     transform: none;
   }
 }
@@ -1396,15 +1396,15 @@ html.dark {
 }
 
 /* Hover-Zustand: hell nur im hellen Modus, dunkel nur im dunklen. */
-:is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover) .jr-hero-img img.jr-hero-light.jr-hero-hover {
+:is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover, .jr-in-view) .jr-hero-img img.jr-hero-light.jr-hero-hover {
   opacity: 1;
 }
 
-:is(html.dark, .dark) :is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover) .jr-hero-img img.jr-hero-light.jr-hero-hover {
+:is(html.dark, .dark) :is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover, .jr-in-view) .jr-hero-img img.jr-hero-light.jr-hero-hover {
   opacity: 0;
 }
 
-:is(html.dark, .dark) :is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover) .jr-hero-img img.jr-hero-dark.jr-hero-hover {
+:is(html.dark, .dark) :is(.jr-card-link:hover, .jr-card-link:focus-visible, .jr-article-hero:hover, .jr-article-link:hover, .jr-in-view) .jr-hero-img img.jr-hero-dark.jr-hero-hover {
   opacity: 1;
 }
 
