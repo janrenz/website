@@ -41,7 +41,7 @@
   target = "_blank"
 
 [[footer]] 
-  name = "Imprint"
+  name = "Imprint & Privacy"
   pageRef = "impressum"
   weight = 50
 
