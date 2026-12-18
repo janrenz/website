@@ -1337,30 +1337,6 @@ html.dark {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .jr-card-link,
-  .jr-card-media img {
-    transition: none;
-  }
-
-  .jr-card-link:hover,
-  .jr-card-link:is(:hover, .jr-in-view) .jr-card-media .jr-hero-img {
-    transform: none;
-  }
-
-  .jr-hero-img img {
-    transition: none;
-  }
-
-  .jr-avatar {
-    animation: none;
-  }
-
-  .jr-intro:is(:hover, .jr-in-view) .jr-avatar {
-    transform: none;
-  }
-}
-
 /* ---------------------------------------------------------------------------
    Titelbilder im Papier-Look (layouts/partials/jr/hero-img.html):
    helles Bild im Fluss, Dunkel- und Hover-Varianten liegen deckungsgleich
@@ -1435,5 +1411,46 @@ span.jr-article-link-thumb {
 @media (max-width: 720px) {
   .jr-article-hero .jr-hero-img {
     border-radius: 0.9rem;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Weniger Bewegung: Wer im System oder Browser "Bewegung reduzieren"
+   eingestellt hat, sieht keine Animation. Kein Schweben, Neigen, Zoomen
+   oder Ueberblenden, kein Wechsel in den Hover-Zustand, kein weiches
+   Scrollen. Steht bewusst am Ende der Datei, damit es alles davor
+   ueberschreibt. (scroll-hover.js steigt in diesem Fall ebenfalls aus.)
+   --------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .jr-home *,
+  .jr-home *::before,
+  .jr-home *::after,
+  .jr-article-hero *,
+  .jr-article-link *,
+  .jr-avatar,
+  .jr-avatar img {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .jr-card-link,
+  .jr-card-link:hover,
+  .jr-card-link:focus-visible,
+  .jr-hero-img,
+  .jr-hero-img img,
+  .jr-avatar,
+  .jr-intro:hover .jr-avatar {
+    transform: none !important;
+    translate: none !important;
+    rotate: none !important;
+  }
+
+  .jr-hero-img img.jr-hero-hover,
+  .jr-avatar img.jr-avatar-hover {
+    display: none !important;
   }
 }
