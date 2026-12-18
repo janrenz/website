@@ -9,6 +9,8 @@ lastmod: 2026-12-11
 translationKey: "agents-need-more-than-a-chat"
 heroImage: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-hell.webp"
 heroImageDark: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-dunkel.webp"
+heroImageHover: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/agents-brauchen-mehr-als-einen-chat/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accent dots: a large shared table holds a Kanban board, a spreadsheet, a whiteboard with shapes and arrows, and a browser window. Three people and two robot agents work on them at the same time. Fine lines connect everything to a glowing hub in the middle; only a small speech bubble floats at the edge."
 ---
 

@@ -7,6 +7,8 @@ tags: ["KI", "Agentic AI", "Teamarbeit", "Infrastruktur", "Tools"]
 translationKey: "my-teammate-the-agent"
 heroImage: "/img/blog/mein-teamkollege-der-agent/papier-hell.webp"
 heroImageDark: "/img/blog/mein-teamkollege-der-agent/papier-dunkel.webp"
+heroImageHover: "/img/blog/mein-teamkollege-der-agent/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/mein-teamkollege-der-agent/papier-dunkel-hover.webp"
 heroAlt: "Menschen und humanoide KI-Agenten sitzen gemeinsam an einem runden Tisch um eine leuchtende, vernetzte Wissenslandschaft und arbeiten gemeinsam daran."
 ---
 

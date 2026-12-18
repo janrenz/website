@@ -7,6 +7,8 @@ tags: ["Bildungsinfrastruktur", "KI", "AiS.Chat", "Onboarding", "Community"]
 translationKey: "last-mile-is-human"
 heroImage: "/img/blog/letzte-meile-menschlich/papier-hell.webp"
 heroImageDark: "/img/blog/letzte-meile-menschlich/papier-dunkel.webp"
+heroImageHover: "/img/blog/letzte-meile-menschlich/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/letzte-meile-menschlich/papier-dunkel-hover.webp"
 heroAlt: "Von einem Dokument-Symbol führt eine leuchtende Linie über eine Bergsilhouette hinweg zu einer kleinen Gruppe von Menschen, die vor einem Fenster gemeinsam an einem Strang ziehen."
 ---
 

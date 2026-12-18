@@ -8,6 +8,8 @@ tags: ["KI", "Infrastruktur", "Digitale Souveränität", "Governance"]
 translationKey: "model-selection-needs-infrastructure"
 heroImage: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell.webp"
 heroImageDark: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel.webp"
+heroImageHover: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel-hover.webp"
 heroAlt: "Papierdiorama eines Modell-Dschungels aus unterschiedlichen KI-Komponenten; ein zentraler Routing-Knoten verbindet eine Anfrage mit passenden Bearbeitungswegen."
 ---
 

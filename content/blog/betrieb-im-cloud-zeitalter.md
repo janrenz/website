@@ -8,6 +8,8 @@ tags: ["Cloud", "IT-Sicherheit", "Digitale Souveränität", "Infrastruktur", "Be
 translationKey: "operations-in-the-cloud-era"
 heroImage: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell.webp"
 heroImageDark: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel.webp"
+heroImageHover: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel-hover.webp"
 heroAlt: "Eine Wolke, verbunden über einen roten Stamm mit vier Bausteinen: Sicherheit (Schild mit Häkchen), Vernetzung (Knotenpunkte), Monitoring (Pulskurve) und Wiederherstellung (Kreispfeil mit Wolke)."
 ---
 

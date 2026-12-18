@@ -7,6 +7,8 @@ tags: ["educational infrastructure", "educational media", "apps", "PWA", "digita
 translationKey: "last-mile-educational-media-infrastructure"
 heroImage: "/img/blog/letzte-meile-bildungsmedien/papier-hell.webp"
 heroImageDark: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel.webp"
+heroImageHover: "/img/blog/letzte-meile-bildungsmedien/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/letzte-meile-bildungsmedien/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama about the technical last mile of digital educational media: platform services connect via a red transition axis with personal devices, file cards, pen and touch interaction, and a digital board in the classroom."
 ---
 

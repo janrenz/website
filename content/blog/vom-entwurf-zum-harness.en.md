@@ -8,6 +8,8 @@ tags: ["AI", "Agentic AI", "UX", "AX", "Design", "KERN UX", "Teamwork"]
 translationKey: "from-mockup-to-harness"
 heroImage: "/img/blog/vom-entwurf-zum-harness/papier-hell.webp"
 heroImageDark: "/img/blog/vom-entwurf-zum-harness/papier-dunkel.webp"
+heroImageHover: "/img/blog/vom-entwurf-zum-harness/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/vom-entwurf-zum-harness/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama in navy, ice blue and off-white with red accents: on the left, individual screen designs lie scattered. In the middle, screens travel along a track through three open gates with red checkpoints. On the right stands a small group of people, with a dotted red line leading from them back to the gates."
 ---
 

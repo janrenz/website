@@ -8,6 +8,8 @@ tags: ["cloud", "IT security", "digital sovereignty", "infrastructure", "operati
 translationKey: "operations-in-the-cloud-era"
 heroImage: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell.webp"
 heroImageDark: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel.webp"
+heroImageHover: "/img/blog/betrieb-im-cloud-zeitalter/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/betrieb-im-cloud-zeitalter/papier-dunkel-hover.webp"
 heroAlt: "A cloud, connected via a red trunk to four blocks: security (a shield with a checkmark), connectivity (a node graph), monitoring (a pulse line), and recovery (a circular arrow with a cloud)."
 ---
 

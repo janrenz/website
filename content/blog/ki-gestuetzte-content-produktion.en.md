@@ -7,6 +7,8 @@ tags: ["Content production", "AI", "Video", "Workflow", "Hyperframes"]
 translationKey: "ki-content-production"
 heroImage: "/img/blog/ki-content-production/papier-hell.webp"
 heroImageDark: "/img/blog/ki-content-production/papier-dunkel.webp"
+heroImageHover: "/img/blog/ki-content-production/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/ki-content-production/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama of a content-production scene with microphone and transcript, code workspace, and finished video"
 ---
 

@@ -8,6 +8,8 @@ tags: ["AI", "infrastructure", "digital sovereignty", "governance"]
 translationKey: "model-selection-needs-infrastructure"
 heroImage: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell.webp"
 heroImageDark: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel.webp"
+heroImageHover: "/img/blog/modellwahl-braucht-infrastruktur/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/modellwahl-braucht-infrastruktur/papier-dunkel-hover.webp"
 heroAlt: "Folded-paper diorama of a model jungle made of different AI components; a central routing node connects a request to matching processing paths."
 ---
 

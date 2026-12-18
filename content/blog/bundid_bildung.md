@@ -7,6 +7,8 @@ tags: ["infrastructure", "bundid"]
 translationKey: "bundid-and-education"
 heroImage: "/img/blog/bundid-bildung/papier-hell.webp"
 heroImageDark: "/img/blog/bundid-bildung/papier-dunkel.webp"
+heroImageHover: "/img/blog/bundid-bildung/papier-hell-hover.webp"
+heroImageDarkHover: "/img/blog/bundid-bildung/papier-dunkel-hover.webp"
 heroAlt: "Papierdiorama zu bund.id und Bildung: eine digitale Identitäts- und Wallet-Infrastruktur verbindet öffentliche Verwaltungsdienste mit Bildungsinstitutionen, Datenschutz, Nachweisen und interoperablen Schnittstellen."
 ---
 
