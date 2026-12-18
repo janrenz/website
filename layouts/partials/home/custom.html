@@ -1,0 +1,114 @@
+{{/* Startseite: kurzer Kopf, neuester Beitrag gross, darunter alle Beitraege
+     als Raster mit Themenfilter. Themen kommen automatisch aus den Tags
+     (data/themen.yaml, partials/jr/themen.html). Ohne JavaScript sind
+     einfach alle Beitraege sichtbar. */}}
+{{- $de := eq .Lang "de" -}}
+{{- $pages := where .Site.RegularPages "Type" "in" .Site.Params.mainSections -}}
+{{- $pages = $pages.ByDate.Reverse -}}
+<div class="jr-home">
+  <header class="jr-intro">
+    {{- with .Site.Author.image }}
+      {{- $src := . | relURL }}
+      {{- with resources.Get . }}{{ $src = (.Fill "192x192").RelPermalink }}{{ end }}
+      <img class="jr-intro-avatar" src="{{ $src }}" width="96" height="96" alt="{{ $.Site.Author.name }}" />
+    {{- end }}
+    <div class="jr-intro-text">
+      <h1 class="jr-intro-name">{{ .Site.Author.name | default .Site.Title }}</h1>
+      {{- with .Site.Author.headline }}
+        <p class="jr-intro-headline">{{ . | markdownify | emojify }}</p>
+      {{- end }}
+      {{- with .Content }}<div class="jr-intro-content prose dark:prose-invert">{{ . | emojify }}</div>{{ end }}
+      <div class="jr-intro-links">
+        {{ partialCached "author-links.html" . }}
+        <a class="jr-intro-blog" href="{{ "blog/" | relLangURL }}">{{ if $de }}Alle Beiträge im Archiv{{ else }}Browse the archive{{ end }} →</a>
+      </div>
+    </div>
+  </header>
+
+  {{- with index $pages 0 }}
+    <section class="jr-featured" aria-label="{{ if $de }}Neuester Beitrag{{ else }}Latest post{{ end }}">
+      {{ partial "jr/article-card.html" (dict "page" . "featured" true) }}
+    </section>
+  {{- end }}
+
+  {{- $rest := after 1 $pages }}
+  {{- if $rest }}
+    {{- /* Nur Themen anzeigen, die wirklich vorkommen, mit Anzahl. */}}
+    {{- $counts := dict }}
+    {{- range $pages }}
+      {{- range (partial "jr/themen.html" .) }}
+        {{- $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) }}
+      {{- end }}
+    {{- end }}
+    <section class="jr-all" aria-labelledby="jr-all-title">
+      <div class="jr-all-head">
+        <h2 id="jr-all-title" class="jr-all-title">{{ if $de }}Alle Beiträge{{ else }}All posts{{ end }} <span class="jr-all-count">{{ len $pages }}</span></h2>
+        <div class="jr-filter" role="group" aria-label="{{ if $de }}Nach Thema filtern{{ else }}Filter by topic{{ end }}" hidden>
+          <button type="button" data-jr-thema="" aria-pressed="true">{{ if $de }}Alle{{ else }}All{{ end }}</button>
+          {{- range .Site.Data.themen }}
+            {{- $n := index $counts .id }}
+            {{- if $n }}
+              <button type="button" data-jr-thema="{{ .id }}" aria-pressed="false">{{ index . $.Lang | default .de }} <span>{{ $n }}</span></button>
+            {{- end }}
+          {{- end }}
+        </div>
+      </div>
+      <div class="jr-grid">
+        {{- range $rest }}
+          {{ partial "jr/article-card.html" (dict "page" . "featured" false) }}
+        {{- end }}
+      </div>
+      <p class="jr-filter-empty" hidden>{{ if $de }}Zu diesem Thema gibt es noch keine weiteren Beiträge.{{ else }}No further posts on this topic yet.{{ end }}</p>
+    </section>
+  {{- end }}
+</div>
+<script>
+  (function () {
+    var filter = document.querySelector(".jr-filter");
+    if (!filter) return;
+    var cards = document.querySelectorAll(".jr-home .jr-card");
+    var featured = document.querySelector(".jr-featured");
+    var empty = document.querySelector(".jr-filter-empty");
+    var count = document.querySelector(".jr-all-count");
+    var total = cards.length;
+    filter.hidden = false;
+
+    function matches(card, thema) {
+      return !thema || (" " + card.getAttribute("data-themen") + " ").indexOf(" " + thema + " ") !== -1;
+    }
+
+    function show(thema) {
+      var visible = 0;
+      var gridVisible = 0;
+      for (var i = 0; i < cards.length; i++) {
+        var ok = matches(cards[i], thema);
+        if (ok) visible++;
+        if (featured && featured.contains(cards[i])) {
+          featured.hidden = !ok;
+        } else {
+          cards[i].hidden = !ok;
+          if (ok) gridVisible++;
+        }
+      }
+      if (count) count.textContent = thema ? visible + " / " + total : total;
+      if (empty) empty.hidden = gridVisible > 0;
+      var buttons = filter.querySelectorAll("[data-jr-thema]");
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].setAttribute("aria-pressed", buttons[j].getAttribute("data-jr-thema") === thema ? "true" : "false");
+      }
+    }
+
+    filter.addEventListener("click", function (event) {
+      var btn = event.target.closest("[data-jr-thema]");
+      if (!btn) return;
+      var thema = btn.getAttribute("data-jr-thema");
+      show(thema);
+      try {
+        history.replaceState(null, "", thema ? "#thema=" + thema : location.pathname);
+      } catch (e) {}
+    });
+
+    var m = /^#thema=([a-z0-9-]+)$/.exec(location.hash);
+    if (m && filter.querySelector('[data-jr-thema="' + m[1] + '"]')) show(m[1]);
+  })();
+</script>

@@ -1,0 +1,44 @@
+{{/* Karte fuer einen Beitrag auf der Startseite.
+     Aufruf: partial "jr/article-card.html" (dict "page" $p "featured" false) */}}
+{{- $p := .page -}}
+{{- $featured := .featured | default false -}}
+{{- $lang := $p.Lang -}}
+{{- $themen := partial "jr/themen.html" $p -}}
+{{- $href := $p.RelPermalink -}}
+{{- with $p.Params.externalUrl }}{{ $href = . }}{{ end -}}
+<article class="jr-card{{ if $featured }} jr-card--featured{{ end }}" data-themen="{{ delimit $themen " " }}">
+  <a class="jr-card-link" href="{{ $href }}"{{ with $p.Params.externalUrl }} target="_blank" rel="external"{{ end }}>
+    {{- with $p.Params.heroImage }}
+      <div class="jr-card-media">
+        <img src="{{ . | safeURL }}" alt="{{ $p.Params.heroAlt | default $p.Title }}" loading="{{ if $featured }}eager{{ else }}lazy{{ end }}" decoding="async" />
+      </div>
+    {{- else }}
+      <div class="jr-card-media jr-card-media--empty" aria-hidden="true"><span>{{ substr $p.Title 0 1 }}</span></div>
+    {{- end }}
+    <div class="jr-card-body">
+      {{- if $featured }}
+        <p class="jr-card-kicker">{{ if eq $lang "de" }}Neuester Beitrag{{ else }}Latest post{{ end }}</p>
+      {{- end }}
+      <h3 class="jr-card-title">{{ $p.Title | emojify }}</h3>
+      <p class="jr-card-meta">
+        <time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "functions/date.html" $p.Date }}</time>
+        {{- if ne $p.ReadingTime 0 }}
+          <span aria-hidden="true">·</span>
+          <span>{{ i18n "article.reading_time" $p.ReadingTime | emojify }}</span>
+        {{- end }}
+      </p>
+      {{- $text := $p.Params.description | default $p.Summary }}
+      {{- if $featured }}{{ $text = $p.Summary | default $p.Params.description }}{{ end }}
+      <p class="jr-card-summary">{{ $text | plainify | htmlUnescape | truncate (cond $featured 420 220) }}</p>
+      {{- with $themen }}
+        <ul class="jr-card-themen" aria-label="{{ if eq $lang "de" }}Themen{{ else }}Topics{{ end }}">
+          {{- range site.Data.themen }}
+            {{- if in $themen .id }}
+              <li>{{ index . $lang | default .de }}</li>
+            {{- end }}
+          {{- end }}
+        </ul>
+      {{- end }}
+    </div>
+  </a>
+</article>

@@ -1,0 +1,38 @@
+# Themen fuer die Startseite.
+# Jeder Beitrag bekommt seine Themen automatisch: Ein Thema passt, wenn einer
+# der Tags des Beitrags (Gross-/Kleinschreibung egal) in "tags" steht.
+# Neue Beitraege brauchen also nichts Zusaetzliches im Frontmatter.
+# Wer ein Thema von Hand setzen will, schreibt im Frontmatter z. B.
+#   themen: ["ki-agenten"]
+# "tags" sind die spezifischen Tags. "fallback" greift nur, wenn kein
+# spezifischer Tag passt (z. B. nur "KI" oder "Infrastruktur"), damit die
+# allgemeinen Tags nicht fast jeden Beitrag in jedes Thema werfen.
+# Die Reihenfolge hier ist die Reihenfolge der Filter auf der Startseite.
+- id: ki-agenten
+  de: KI & Agenten
+  en: AI & agents
+  tags: [agentic ai, mcp, buzz, tools, ais, ais.chat, aischat]
+  fallback: [ki, ai]
+- id: bildungsinfrastruktur
+  de: Bildungsinfrastruktur
+  en: Education infrastructure
+  fallback: [infrastruktur, infrastructure]
+  tags: [bildungsinfrastruktur, educational infrastructure,
+         lerninfrastruktur, learning infrastructure, interoperabilität, interoperability,
+         bundid, pwa, apps, oer, public code]
+- id: bildungsmedien
+  de: Bildungsmedien & Content
+  en: Educational media & content
+  tags: [bildungsmedien, educational media, h5p, content-produktion, content production,
+         video, hyperframes, digitale tafeln, digital boards]
+- id: souveraenitaet
+  de: Souveränität & Betrieb
+  en: Sovereignty & operations
+  tags: [digitale souveränität, digital sovereignty, cloud, it-sicherheit, it security,
+         betrieb, operations, governance, datenschutz, privacy, nachhaltigkeit,
+         sustainability, klimaschutz, climate protection]
+- id: zusammenarbeit
+  de: Zusammenarbeit & UX
+  en: Teamwork & UX
+  tags: [teamarbeit, teamwork, ux, ax, design, kern ux, community, onboarding,
+         barrierefreiheit, accessibility]
