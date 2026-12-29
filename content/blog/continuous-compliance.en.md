@@ -15,7 +15,11 @@ heroAlt: "Folded-paper diorama: four small paper robots work at an oval conveyor
 
 > Thesis: If software changes every day, a review every two or three years says little about its state today. So we should no longer only sign off the finished product. We should build the rules in where software is made.
 
-A learning app passes its data protection review in January. In February it gets a new home page, in March a chat, in April a different service for error tracking. The review report is still in the folder. It isn't wrong. It just describes an app that no longer exists in that form.
+One of my first jobs, back in the nineties: I worked on a management system for T-Online's software CDs. T-Online was Deutsche Telekom's internet service. Even then, people worked on the software every day. But at some point, one version went out. It was pressed onto a CD and sent off. Then the disc lay in people's homes, on a desk or in a drawer. There was nothing we could change about it any more.
+
+In the early years of the internet, this loosened up. Still, a release remained an event. At some point the version was out, and then it was gone.
+
+Today we live in a completely different world. A learning app passes its data protection review in January. In February it gets a new home page, in March a chat, in April a different service for error tracking. The review report is still in the folder. It isn't wrong. It just describes an app that no longer exists in that form.
 
 The problem isn't new. But AI is making it considerably worse. So here, shortly before the end of the year, is an impulse I'd like to discuss in 2027.
 
@@ -32,7 +36,7 @@ These rules are sensibly designed. At VIDIS, changes that could increase the ris
 
 Still, there is an assumption in there. The page on the [participation process](https://www.vidis.schule/teilnahmeprozess/) states it explicitly: at the start, the offering is "fully programmed" and "no longer in the development phase".
 
-Fully programmed. When is software ever that today?
+Fully programmed. For the CD, that was true. When is software ever that today?
 
 ## The software factory doesn't know "finished"
 

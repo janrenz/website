@@ -15,7 +15,11 @@ heroAlt: "Diorama aus gefaltetem Papier: Vier kleine Papierroboter arbeiten an e
 
 > These: Wenn sich Software täglich ändert, sagt eine Prüfung alle zwei oder drei Jahre wenig über ihren heutigen Zustand. Wir sollten deshalb nicht mehr nur das fertige Produkt abnehmen. Wir sollten die Regeln dort einbauen, wo Software entsteht.
 
-Eine Lern-App besteht im Januar ihre Datenschutzprüfung. Im Februar bekommt sie eine neue Startseite, im März einen Chat, im April einen anderen Dienst für die Fehleranalyse. Der Prüfbericht liegt weiter im Ordner. Er ist nicht falsch. Er beschreibt nur eine App, die es so nicht mehr gibt.
+Einer meiner ersten Jobs in den Neunzigern: Ich habe an einem Managementsystem für die Software-CDs von T-Online gearbeitet. Auch damals wurde täglich an der Software gebaut. Aber irgendwann ging ein Stand raus. Er wurde auf CD gepresst und verschickt. Dann lag die Scheibe bei den Leuten zu Hause, auf dem Schreibtisch oder in einer Schublade. Ändern konnten wir daran nichts mehr.
+
+In den ersten Jahren des Internets wurde das lockerer. Trotzdem blieb ein Release ein Ereignis. Irgendwann war die Version draußen, und dann war sie weg.
+
+Heute leben wir in einer komplett anderen Welt. Eine Lern-App besteht im Januar ihre Datenschutzprüfung. Im Februar bekommt sie eine neue Startseite, im März einen Chat, im April einen anderen Dienst für die Fehleranalyse. Der Prüfbericht liegt weiter im Ordner. Er ist nicht falsch. Er beschreibt nur eine App, die es so nicht mehr gibt.
 
 Das Problem ist nicht neu. Aber KI verschärft es gerade erheblich. Deshalb kurz vor Jahresende ein Impuls, über den ich 2027 gern diskutieren möchte.
 
@@ -32,7 +36,7 @@ Diese Regeln sind vernünftig gemacht. Bei VIDIS lösen auch Änderungen, die da
 
 Trotzdem steckt darin eine Annahme. Auf der Seite zum [Teilnahmeprozess](https://www.vidis.schule/teilnahmeprozess/) steht sie ausdrücklich: Das Angebot ist zum Start „fertig programmiert“ und „nicht mehr in der Entwicklungsphase“.
 
-Fertig programmiert. Wann ist Software das heute noch?
+Fertig programmiert. Bei der CD stimmte das. Wann ist Software das heute noch?
 
 ## Die Softwarefabrik kennt kein „fertig“
 
