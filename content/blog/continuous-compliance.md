@@ -2,7 +2,7 @@
 title: "Compliance gehört in die Fabrik, nicht ans Werkstor"
 date: 2026-12-29
 draft: false
-description: "KI-Softwarefabriken ändern Software täglich, Siegel und Datenschutzprüfungen gelten für Jahre. Ein Impuls zum Jahresende: Warum wir Compliance in den Entstehungsprozess einbauen sollten und was wir mit dem VIDIS-Checker darüber gelernt haben."
+description: "KI-Softwarefabriken ändern Software täglich, Zertifikate und Datenschutzprüfungen gelten für Jahre. Ein Impuls zum Jahresende: Warum wir Compliance in den Entstehungsprozess einbauen sollten und was wir mit dem VIDIS-Checker darüber gelernt haben."
 summary: "Ein Zertifikat gilt bis zu drei Jahre, eine VIDIS-Prüfung in der Regel zwei. In dieser Zeit baut eine KI-Softwarefabrik ein Produkt mehrfach um. Der Beitrag erklärt, wie solche Fabriken arbeiten, was Continuous Compliance bedeutet und wie Prüfkriterien von VIDIS oder eduCheck zu ganz normalen Anforderungen werden."
 tags: ["KI", "Agentic AI", "Compliance", "Datenschutz", "VIDIS", "eduCheck", "Bildung"]
 translationKey: "continuous-compliance"
@@ -73,7 +73,7 @@ Spannend wird das in Verbindung mit der Softwarefabrik. Denn dort gibt es bereit
 
 Jedes Entwicklungsteam arbeitet mit Anforderungen. Funktionale beschreiben, was eine Software können muss. Nicht-funktionale beschreiben, wie gut sie es tut: schnell, sicher, stabil. Beides wird laufend getestet. Niemand wartet damit drei Jahre.
 
-Genauso können wir Compliance behandeln. Der [Prüfkriterienkatalog von eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) etwa beschreibt, was digitale Bildungsmedien bei Recht und Datenschutz, Technik und IT-Sicherheit sowie Barrierefreiheit erfüllen sollen. Darin steckt beides:
+Genauso können wir Compliance behandeln. Der [Prüfkriterienkatalog von eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) etwa beschreibt, was digitale Bildungsmedien bei Recht und Datenschutz, Technik und IT-Sicherheit sowie Barrierefreiheit erfüllen sollen. Wie das Ergebnis einer eduCheck-Prüfung einmal aussieht, wird erst noch festgelegt. Mit den Kriterien lässt sich aber schon heute arbeiten. Darin steckt beides:
 
 - **Funktional:** Benutzerdaten lassen sich bei einem Schulwechsel mitnehmen. Eine Zwei-Faktor-Authentifizierung ist möglich. Videos haben Untertitel.
 - **Nicht-funktional:** Daten sind verschlüsselt. Die Architektur ist skalierbar. Die Navigation ist durchgehend konsistent.
@@ -110,15 +110,15 @@ Es gibt gute Gründe, vorsichtig zu sein.
 
 **Das Recht bleibt, wie es ist.** Eine Zertifizierung nach der DSGVO erteilen weiterhin zugelassene Stellen oder Aufsichtsbehörden. Continuous Compliance schafft sie nicht ab. Sie liefert ihnen bessere Belege.
 
-## Das Siegel der Zukunft hat einen Zeitstempel
+## Der Nachweis der Zukunft hat einen Zeitstempel
 
-Was folgt daraus? Ich glaube nicht, dass Siegel verschwinden. Eine Lehrkraft hat keine Zeit, Prüfprotokolle zu lesen. Sie braucht ein einfaches Zeichen, dem sie vertrauen kann. Nur sollte dieses Zeichen etwas über heute aussagen.
+Was folgt daraus? Ich glaube nicht, dass Prüfungen und Zertifikate verschwinden. Eine Lehrkraft hat keine Zeit, Prüfprotokolle zu lesen. Sie braucht ein einfaches Zeichen, dem sie vertrauen kann. Nur sollte dieses Zeichen etwas über heute aussagen.
 
 Vier Schritte halte ich für sinnvoll:
 
 - **Kriterien maschinenlesbar veröffentlichen.** Mit Versionsnummer, Beispielen und Tests, gepflegt von denen, die sie verantworten.
 - **Den Prozess mitprüfen.** Die Prüfstelle schaut nicht nur auf das Produkt. Sie fragt auch: Welche Regeln sind hinterlegt? Was passiert, wenn eine Prüfung fehlschlägt? Wer darf eine Ausnahme genehmigen?
-- **Belege laufend liefern.** Jede Version bringt ihren Nachweis mit. Ein Siegel könnte dann zeigen, wann zuletzt geprüft wurde und nach welcher Fassung der Kriterien.
+- **Belege laufend liefern.** Jede Version bringt ihren Nachweis mit. So lässt sich jederzeit zeigen, wann zuletzt geprüft wurde und nach welcher Fassung der Kriterien.
 - **Menschen dort einsetzen, wo es zählt.** Bei Stichproben, Grenzfällen und neuen Risiken, statt beim Suchen nach dem Impressum.
 
 Davon hätten auch kleine Anbieter etwas. Wer seine Lücken schon beim Bauen findet, erlebt bei der Prüfung keine teure Überraschung.

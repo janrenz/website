@@ -2,7 +2,7 @@
 title: "Compliance belongs inside the factory, not at the gate"
 date: 2026-12-29
 draft: false
-description: "AI software factories change software every day, while seals and data protection reviews are valid for years. A year-end impulse: why we should build compliance into the way software is made, and what the VIDIS Checker taught us about it."
+description: "AI software factories change software every day, while certificates and data protection reviews are valid for years. A year-end impulse: why we should build compliance into the way software is made, and what the VIDIS Checker taught us about it."
 summary: "A certificate is valid for up to three years, a VIDIS review usually for two. In that time, an AI software factory rebuilds a product several times over. This post explains how such factories work, what continuous compliance means, and how criteria from VIDIS or eduCheck become ordinary requirements."
 tags: ["AI", "Agentic AI", "Compliance", "Data protection", "VIDIS", "eduCheck", "Education"]
 translationKey: "continuous-compliance"
@@ -73,7 +73,7 @@ This gets exciting in combination with the software factory. Because there is al
 
 Every development team works with requirements. Functional ones describe what software must be able to do. Non-functional ones describe how well it does it: fast, secure, stable. Both are tested continuously. Nobody waits three years for that.
 
-We can treat compliance the same way. The [criteria catalogue of eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) (in German), for example, describes what digital educational media should fulfil in terms of law and data protection, technology and IT security, and accessibility. It contains both kinds:
+We can treat compliance the same way. The [criteria catalogue of eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) (in German), for example, describes what digital educational media should fulfil in terms of law and data protection, technology and IT security, and accessibility. What the result of an eduCheck review will look like has yet to be decided. But the criteria can already be put to work today. They contain both kinds:
 
 - **Functional:** User data can be taken along when changing schools. Two-factor authentication is possible. Videos have subtitles.
 - **Non-functional:** Data is encrypted. The architecture is scalable. Navigation is consistent throughout.
@@ -110,15 +110,15 @@ There are good reasons to be careful.
 
 **The law stays as it is.** GDPR certification is still issued by accredited bodies or supervisory authorities. Continuous compliance doesn't abolish them. It gives them better evidence.
 
-## The seal of the future has a timestamp
+## The proof of the future has a timestamp
 
-What follows from this? I don't believe seals will disappear. Teachers don't have time to read check logs. They need a simple sign they can trust. But that sign should say something about today.
+What follows from this? I don't believe reviews and certificates will disappear. Teachers don't have time to read check logs. They need a simple sign they can trust. But that sign should say something about today.
 
 I think four steps make sense:
 
 - **Publish criteria in machine-readable form.** With version numbers, examples and tests, maintained by those responsible for them.
 - **Review the process too.** The reviewers don't only look at the product. They also ask: which rules are in place? What happens when a check fails? Who may approve an exception?
-- **Deliver evidence continuously.** Every version brings its own proof. A seal could then show when the last check took place and which version of the criteria it used.
+- **Deliver evidence continuously.** Every version brings its own proof. That makes it possible to show at any time when the last check took place and which version of the criteria it used.
 - **Use people where it counts.** For spot checks, borderline cases and new risks, instead of searching for the legal notice.
 
 Small providers would benefit as well. If you find your gaps while building, the review won't bring an expensive surprise.
