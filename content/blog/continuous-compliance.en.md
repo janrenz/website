@@ -3,7 +3,7 @@ title: "Compliance belongs inside the factory, not at the gate"
 date: 2026-12-29
 draft: false
 description: "AI software factories change software every day, while seals and data protection reviews are valid for years. A year-end impulse: why we should build compliance into the way software is made, and what the VIDIS Checker taught us about it."
-summary: "A certificate is valid for up to three years, a VIDIS review usually for two. In that time, an AI software factory rebuilds a product several times over. This post explains how such factories work, what continuous compliance means, and how criteria from VIDIS or eduCheck become ordinary non-functional requirements."
+summary: "A certificate is valid for up to three years, a VIDIS review usually for two. In that time, an AI software factory rebuilds a product several times over. This post explains how such factories work, what continuous compliance means, and how criteria from VIDIS or eduCheck become ordinary requirements."
 tags: ["AI", "Agentic AI", "Compliance", "Data protection", "VIDIS", "eduCheck", "Education"]
 translationKey: "continuous-compliance"
 heroImage: "/img/blog/continuous-compliance/papier-hell.webp"
@@ -67,9 +67,16 @@ This gets exciting in combination with the software factory. Because there is al
 
 ## Review criteria become ordinary requirements
 
-Every development team knows non-functional requirements. The page should load quickly. It should stay stable under heavy traffic. Nobody waits three years to test that.
+Every development team works with requirements. Functional ones describe what software must be able to do. Non-functional ones describe how well it does it: fast, secure, stable. Both are tested continuously. Nobody waits three years for that.
 
-We can treat compliance the same way. The [criteria catalogue of eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) (in German), for example, describes what digital educational media should fulfil in terms of law and data protection, technology and IT security, and accessibility. So far, it's a document you read before the review. In the software factory, it becomes material that agents work with. In three places:
+We can treat compliance the same way. The [criteria catalogue of eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) (in German), for example, describes what digital educational media should fulfil in terms of law and data protection, technology and IT security, and accessibility. It contains both kinds:
+
+- **Functional:** User data can be taken along when changing schools. Two-factor authentication is possible. Videos have subtitles.
+- **Non-functional:** Data is encrypted. The architecture is scalable. Navigation is consistent throughout.
+
+Some criteria don't concern the software at all but the provider, such as an incident response plan. They belong in the process too, just as a task for people.
+
+So far, the catalogue is a document you read before the review. In the software factory, it becomes material that agents work with. In three places:
 
 - **Before building, as a specification.** The agent knows that only essential cookies are allowed when students use the product. It never adds the analytics tool in the first place.
 - **While building, as a test.** If an image lacks alternative text, the check fails. The agent fixes it before a human even sees the change.

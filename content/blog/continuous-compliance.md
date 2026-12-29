@@ -3,7 +3,7 @@ title: "Compliance gehört in die Fabrik, nicht ans Werkstor"
 date: 2026-12-29
 draft: false
 description: "KI-Softwarefabriken ändern Software täglich, Siegel und Datenschutzprüfungen gelten für Jahre. Ein Impuls zum Jahresende: Warum wir Compliance in den Entstehungsprozess einbauen sollten und was wir mit dem VIDIS-Checker darüber gelernt haben."
-summary: "Ein Zertifikat gilt bis zu drei Jahre, eine VIDIS-Prüfung in der Regel zwei. In dieser Zeit baut eine KI-Softwarefabrik ein Produkt mehrfach um. Der Beitrag erklärt, wie solche Fabriken arbeiten, was Continuous Compliance bedeutet und wie Prüfkriterien von VIDIS oder eduCheck zu ganz normalen nicht-funktionalen Anforderungen werden."
+summary: "Ein Zertifikat gilt bis zu drei Jahre, eine VIDIS-Prüfung in der Regel zwei. In dieser Zeit baut eine KI-Softwarefabrik ein Produkt mehrfach um. Der Beitrag erklärt, wie solche Fabriken arbeiten, was Continuous Compliance bedeutet und wie Prüfkriterien von VIDIS oder eduCheck zu ganz normalen Anforderungen werden."
 tags: ["KI", "Agentic AI", "Compliance", "Datenschutz", "VIDIS", "eduCheck", "Bildung"]
 translationKey: "continuous-compliance"
 heroImage: "/img/blog/continuous-compliance/papier-hell.webp"
@@ -67,9 +67,16 @@ Spannend wird das in Verbindung mit der Softwarefabrik. Denn dort gibt es bereit
 
 ## Prüfkriterien werden zu normalen Anforderungen
 
-Jedes Entwicklungsteam kennt nicht-funktionale Anforderungen. Die Seite soll schnell laden. Sie soll auch bei vielen Zugriffen stabil laufen. Niemand testet das erst nach drei Jahren.
+Jedes Entwicklungsteam arbeitet mit Anforderungen. Funktionale beschreiben, was eine Software können muss. Nicht-funktionale beschreiben, wie gut sie es tut: schnell, sicher, stabil. Beides wird laufend getestet. Niemand wartet damit drei Jahre.
 
-Genauso können wir Compliance behandeln. Der [Prüfkriterienkatalog von eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) etwa beschreibt, was digitale Bildungsmedien bei Recht und Datenschutz, Technik und IT-Sicherheit sowie Barrierefreiheit erfüllen sollen. Bisher ist das ein Dokument, das man vor der Prüfung liest. In der Softwarefabrik wird es zu Material, mit dem Agenten arbeiten. Und zwar an drei Stellen:
+Genauso können wir Compliance behandeln. Der [Prüfkriterienkatalog von eduCheck digital](https://educheck.schule/pruefkriterienkatalog/) etwa beschreibt, was digitale Bildungsmedien bei Recht und Datenschutz, Technik und IT-Sicherheit sowie Barrierefreiheit erfüllen sollen. Darin steckt beides:
+
+- **Funktional:** Benutzerdaten lassen sich bei einem Schulwechsel mitnehmen. Eine Zwei-Faktor-Authentifizierung ist möglich. Videos haben Untertitel.
+- **Nicht-funktional:** Daten sind verschlüsselt. Die Architektur ist skalierbar. Die Navigation ist durchgehend konsistent.
+
+Einige Kriterien betreffen gar nicht die Software, sondern den Anbieter, zum Beispiel ein Notfallplan für Sicherheitsvorfälle. Auch die gehören in den Ablauf, nur eben als Aufgabe für Menschen.
+
+Bisher ist das ein Dokument, das man vor der Prüfung liest. In der Softwarefabrik wird es zu Material, mit dem Agenten arbeiten. Und zwar an drei Stellen:
 
 - **Vor dem Bauen als Vorgabe.** Der Agent weiß, dass bei der Nutzung durch Schülerinnen und Schüler nur essenzielle Cookies erlaubt sind. Er baut das Analyse-Werkzeug gar nicht erst ein.
 - **Beim Bauen als Test.** Fehlt einem Bild der Alternativtext, schlägt die Prüfung an. Der Agent bessert nach, bevor ein Mensch die Änderung überhaupt sieht.
