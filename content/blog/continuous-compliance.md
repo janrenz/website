@@ -15,7 +15,9 @@ heroAlt: "Diorama aus gefaltetem Papier: Vier kleine Papierroboter arbeiten an e
 
 > These: Wenn sich Software täglich ändert, sagt eine Prüfung alle zwei oder drei Jahre wenig über ihren heutigen Zustand. Wir sollten deshalb nicht mehr nur das fertige Produkt abnehmen. Wir sollten die Regeln dort einbauen, wo Software entsteht.
 
-Einer meiner ersten Jobs in den Neunzigern: Ich habe an einem Managementsystem für die Software-CDs von T-Online gearbeitet. Auch damals wurde täglich an der Software gebaut. Aber irgendwann ging ein Stand raus. Er wurde auf CD gepresst und verschickt. Dann lag die Scheibe bei den Leuten zu Hause, auf dem Schreibtisch oder in einer Schublade. Ändern konnten wir daran nichts mehr.
+Einer meiner ersten Jobs in den Neunzigern: Ich habe an einem Managementsystem für die CD-ROMs von T-Online gearbeitet. Das waren die Scheiben, die den Computerzeitschriften beilagen. Man konnte sich darauf über Tarife und Angebote informieren. Und dann installierte man die Einwahlsoftware, den Browser und was sonst noch dazugehörte.
+
+Auch damals wurde täglich an der Software gebaut. Aber irgendwann ging ein Stand raus. Er wurde auf CD gepresst und lag dem nächsten Heft bei. Ab da konnte niemand mehr etwas daran ändern.
 
 In den ersten Jahren des Internets wurde das lockerer. Trotzdem blieb ein Release ein Ereignis. Irgendwann war die Version draußen, und dann war sie weg.
 

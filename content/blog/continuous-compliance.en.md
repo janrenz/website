@@ -15,7 +15,9 @@ heroAlt: "Folded-paper diorama: four small paper robots work at an oval conveyor
 
 > Thesis: If software changes every day, a review every two or three years says little about its state today. So we should no longer only sign off the finished product. We should build the rules in where software is made.
 
-One of my first jobs, back in the nineties: I worked on a management system for T-Online's software CDs. T-Online was Deutsche Telekom's internet service. Even then, people worked on the software every day. But at some point, one version went out. It was pressed onto a CD and sent off. Then the disc lay in people's homes, on a desk or in a drawer. There was nothing we could change about it any more.
+One of my first jobs, back in the nineties: I worked on a management system for the CD-ROMs of T-Online, Deutsche Telekom's internet service. These were the discs that came with computer magazines. You could use them to find out about tariffs and offers. And then you installed the dial-up software, the browser and whatever else was needed.
+
+Even then, people worked on the software every day. But at some point, one version went out. It was pressed onto a CD and came with the next issue. From then on, nobody could change anything about it.
 
 In the early years of the internet, this loosened up. Still, a release remained an event. At some point the version was out, and then it was gone.
 
