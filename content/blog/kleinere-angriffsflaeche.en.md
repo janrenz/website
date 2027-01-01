@@ -48,7 +48,7 @@ Usually not. This is where [VIDIS](https://www.vidis.schule/faq/) comes in, the 
 
 That is why, for me, VIDIS is much more than a convenient login. It shrinks the loot at every connected provider.
 
-The idea can be taken further. Two VIDIS work packages point in exactly this direction. Both are planned and not yet in use.
+The idea can be taken further. Two VIDIS work packages point in exactly this direction. Work on both is already under way, at least in part.
 
 ### The name appears only in the browser
 

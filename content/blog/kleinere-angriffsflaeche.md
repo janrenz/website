@@ -48,7 +48,7 @@ Meistens nicht. Genau hier setzt [VIDIS](https://www.vidis.schule/faq/) an, der 
 
 Für mich ist VIDIS deshalb viel mehr als ein bequemer Login. Es verkleinert bei jedem angeschlossenen Anbieter die Beute.
 
-Den Gedanken kann man weiterspinnen. Zwei Arbeitspakete bei VIDIS gehen genau in diese Richtung. Beide sind geplant und noch nicht im Einsatz.
+Den Gedanken kann man weiterspinnen. Zwei Arbeitspakete bei VIDIS gehen genau in diese Richtung. An beiden wird bereits gearbeitet, zumindest in Teilen.
 
 ### Der Name erscheint nur im Browser
 
