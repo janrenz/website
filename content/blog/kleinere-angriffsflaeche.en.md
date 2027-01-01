@@ -91,7 +91,9 @@ In October, the Council of the EU proposed [a different solution](https://www.co
 
 I am not a lawyer, but I do think about what this could mean for learning apps. A provider working with pseudonyms could then say: the GDPR no longer concerns me. For a single pseudonym, that may sound harmless. It becomes critical when data is combined. Times of day, school, year group, learning progress, device identifier: each piece on its own reveals little. Together they can point to one particular child.
 
-My position is clear: a pseudonym is an additional safeguard. It is not a free pass. For that reason alone, a child should not have the same pseudonym with every provider. And we should set out in contracts what providers may do with such data, whatever Brussels decides.
+My position is clear: even if the rules end up being interpreted more loosely, the protection must not become looser. The GDPR is not an end in itself. It protects people, by protecting all data that belongs to them or can be traced back to them. For children, this applies all the more.
+
+So for me, data minimisation is not a way to get rid of the GDPR. It is a way to serve its purpose better. A pseudonym is an additional safeguard, not a free pass. Anyone working with pseudonymous data about pupils should keep treating it as personal data. We should put that in contracts too, whatever Brussels decides. And a child should not have the same pseudonym with every provider.
 
 ## If you aren't logged in, you don't even reach the app
 

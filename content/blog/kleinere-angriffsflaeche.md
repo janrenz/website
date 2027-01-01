@@ -91,7 +91,9 @@ Der Rat der EU-Staaten hat im Oktober eine [andere Lösung](https://www.consiliu
 
 Ich bin kein Jurist, aber was das für Lern-Apps bedeuten könnte, beschäftigt mich. Ein Anbieter mit Pseudonymen könnte dann sagen: Die DSGVO betrifft mich nicht mehr. Für ein einzelnes Pseudonym mag das harmlos klingen. Kritisch wird es, wenn Daten zusammengeführt werden. Uhrzeiten, Schule, Klassenstufe, Lernstand, Gerätekennung: Jedes Stück für sich verrät wenig. Zusammen können sie auf ein einzelnes Kind zeigen.
 
-Meine Haltung dazu ist klar: Ein Pseudonym ist ein zusätzlicher Schutz. Es ist kein Freifahrtschein. Schon deshalb sollte ein Kind nicht bei jedem Anbieter dasselbe Pseudonym haben. Und wir sollten vertraglich regeln, was Anbieter mit solchen Daten tun dürfen, egal wie Brüssel entscheidet.
+Meine Haltung dazu ist klar: Auch wenn die Regeln am Ende lockerer ausgelegt werden, darf der Schutz nicht lockerer werden. Die DSGVO ist kein Selbstzweck. Sie schützt Menschen, und zwar über alle Daten, die zu ihnen gehören oder sich auf sie zurückführen lassen. Bei Kindern gilt das erst recht.
+
+Datensparsamkeit ist für mich deshalb kein Weg, die DSGVO loszuwerden. Sie ist ein Weg, ihren Zweck besser zu erfüllen. Ein Pseudonym ist ein zusätzlicher Schutz und kein Freifahrtschein. Wer mit pseudonymen Daten von Schülerinnen und Schülern arbeitet, sollte sie weiter wie personenbezogene Daten behandeln. Das sollten wir auch vertraglich festhalten, egal wie Brüssel entscheidet. Und ein Kind sollte nicht bei jedem Anbieter dasselbe Pseudonym haben.
 
 ## Wer nicht angemeldet ist, kommt gar nicht erst an die App
 
