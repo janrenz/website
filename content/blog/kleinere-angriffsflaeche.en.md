@@ -42,7 +42,7 @@ For security, this is a real gain. Login, operations, monitoring and updates no 
 
 ## Lever two: data that isn't there can't leak
 
-The second lever is data minimisation. It sounds like paperwork, but it is one of the most effective security measures there is. Take another look at Canvas: names and email addresses. Does a maths app need those?
+The second lever is data minimisation: a provider receives only the data its app really needs. For me, this is one of the most effective security measures there is. Take another look at Canvas: names and email addresses. Does a maths app need those?
 
 Usually not. This is where [VIDIS](https://www.vidis.schule/faq/) comes in, the states' service that sits between the school login and the educational offering. Normally, the provider receives only a pseudonym that it cannot resolve itself. The app recognises learners and remembers their progress. It does not know who they are.
 

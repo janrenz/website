@@ -42,7 +42,7 @@ Für die Sicherheit ist das ein echter Gewinn. Anmeldung, Betrieb, Überwachung 
 
 ## Hebel zwei: Daten, die nicht da sind, fließen nicht ab
 
-Der zweite Hebel ist Datensparsamkeit. Das klingt nach Formular, ist aber eine der wirksamsten Sicherheitsmaßnahmen überhaupt. Schauen wir noch einmal auf Canvas: Namen und E-Mail-Adressen. Braucht eine Mathe-App die?
+Der zweite Hebel ist Datensparsamkeit: Ein Anbieter bekommt nur die Daten, die seine App wirklich braucht. Für mich ist das eine der wirksamsten Sicherheitsmaßnahmen überhaupt. Schauen wir noch einmal auf Canvas: Namen und E-Mail-Adressen. Braucht eine Mathe-App die?
 
 Meistens nicht. Genau hier setzt [VIDIS](https://www.vidis.schule/faq/) an, der Vermittlungsdienst der Länder zwischen Schul-Login und Bildungsangebot. Der Anbieter bekommt im Normalfall nur ein Pseudonym, das er selbst nicht auflösen kann. Die App erkennt Lernende wieder und merkt sich ihren Stand. Wer sie sind, weiß sie nicht.
 
