@@ -74,6 +74,8 @@ In [my dissertation](https://publishup.uni-potsdam.de/opus4-ubp/files/47257/renz
 
 A warning belongs here. AI itself can become the next proxy. Anyone who only consults simulated teachers instead of real ones is simply making the old mistake faster.
 
+And some things it shouldn't stand in for at all. Silke Müller, digital ambassador for the state of Lower Saxony and a former head teacher, [is worried](https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html) that children and teenagers also confide their personal problems to chatbots. What AI cannot replace, she says, or at least that is her great hope, is relationships. I share that hope. If AI takes work off a teacher's hands on Sunday evening, it should be so that there is more time for the children on Tuesday.
+
 ## My conclusion
 
 If I sum this up for myself: in 2027, AI becomes normal. That shows us what is missing, and it won't always be pleasant. But it also gives us the means to move closer to the people we are doing all this for.
