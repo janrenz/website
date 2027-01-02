@@ -74,6 +74,8 @@ In [meiner Dissertation](https://publishup.uni-potsdam.de/opus4-ubp/files/47257/
 
 Eine Warnung gehört dazu. KI kann selbst der nächste Stellvertreter werden. Wer statt echter Lehrkräfte nur noch simulierte befragt, macht den alten Fehler einfach schneller.
 
+Und manches soll KI gar nicht vertreten. Silke Müller, Digitalbotschafterin in Niedersachsen und frühere Schulleiterin, [sorgt sich](https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html), dass Kinder und Jugendliche Chatbots auch ihre persönlichen Probleme anvertrauen. „Was KI nicht ersetzen kann, das ist zumindest meine große Hoffnung, ist Beziehung“, sagt sie. Die Hoffnung teile ich. Wenn die KI am Sonntagabend Arbeit abnimmt, dann damit am Dienstag mehr Zeit für die Kinder bleibt.
+
 ## Mein Fazit
 
 Wenn ich das für mich zusammenfasse: 2027 wird KI normal. Das zeigt uns, was fehlt, und es wird nicht immer angenehm. Aber es gibt uns auch die Mittel, näher an die Menschen heranzurücken, für die wir das alles machen.
